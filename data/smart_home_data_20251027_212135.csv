@@ -1,0 +1,1001 @@
+timestamp,room,occupant_ids,pet_ids,occupant_count,pet_count,hour,day_of_week,situation
+2025-10-27 21:21:35.816470,Study Room,Person_1,Pet_3,1,1,21,0,Working
+2025-10-27 21:21:40.816470,Study Room,Person_10,,1,0,21,0,Relaxing
+2025-10-27 21:21:45.816470,Bedroom,"Person_4,Person_10,Person_8",,3,0,21,0,Watching TV
+2025-10-27 21:21:50.816470,Living Room,"Person_2,Person_1",,2,0,21,0,Eating dinner
+2025-10-27 21:21:55.816470,Bathroom,"Person_2,Person_10","Pet_5,Pet_2",2,2,21,0,Relaxing
+2025-10-27 21:22:00.816470,Kitchen,"Person_5,Person_10",Pet_2,2,1,21,0,Playing with pets
+2025-10-27 21:22:05.816470,Dining Room,"Person_4,Person_2,Person_10",,3,0,21,0,Watching TV
+2025-10-27 21:22:10.816470,Bathroom,"Person_2,Person_8,Person_7","Pet_2,Pet_1",3,2,21,0,Working
+2025-10-27 21:22:15.816470,Study Room,"Person_10,Person_1",Pet_4,2,1,21,0,Playing with pets
+2025-10-27 21:22:20.816470,Study Room,Person_3,"Pet_4,Pet_2",1,2,21,0,Sleeping
+2025-10-27 21:22:25.816470,Study Room,"Person_2,Person_8",Pet_3,2,1,21,0,Eating dinner
+2025-10-27 21:22:30.816470,Dining Room,"Person_3,Person_1,Person_6",Pet_1,3,1,21,0,Watching TV
+2025-10-27 21:22:35.816470,Study Room,Person_5,"Pet_3,Pet_2",1,2,21,0,Relaxing
+2025-10-27 21:22:40.816470,Garage,"Person_6,Person_5,Person_4",,3,0,21,0,Watching TV
+2025-10-27 21:22:45.816470,Bathroom,"Person_9,Person_3,Person_8",Pet_5,3,1,21,0,Relaxing
+2025-10-27 21:22:50.816470,Balcony,"Person_6,Person_7,Person_2",,3,0,21,0,Sleeping
+2025-10-27 21:22:55.816470,Dining Room,"Person_9,Person_8","Pet_5,Pet_3",2,2,21,0,Eating dinner
+2025-10-27 21:23:00.816470,Bedroom,"Person_10,Person_4,Person_1","Pet_4,Pet_1",3,2,21,0,Eating dinner
+2025-10-27 21:23:05.816470,Kitchen,"Person_9,Person_2,Person_7","Pet_3,Pet_2",3,2,21,0,Sleeping
+2025-10-27 21:23:10.816470,Living Room,"Person_4,Person_6,Person_1",,3,0,21,0,Eating dinner
+2025-10-27 21:23:15.816470,Garage,"Person_2,Person_8,Person_4",Pet_3,3,1,21,0,Eating dinner
+2025-10-27 21:23:20.816470,Living Room,"Person_5,Person_4",,2,0,21,0,Working
+2025-10-27 21:23:25.816470,Bedroom,"Person_10,Person_4","Pet_3,Pet_2",2,2,21,0,Working
+2025-10-27 21:23:30.816470,Bedroom,"Person_6,Person_3,Person_10",,3,0,21,0,Playing with pets
+2025-10-27 21:23:35.816470,Living Room,Person_3,"Pet_4,Pet_3",1,2,21,0,Working
+2025-10-27 21:23:40.816470,Garage,"Person_4,Person_3","Pet_5,Pet_4",2,2,21,0,Reading a book
+2025-10-27 21:23:45.816470,Dining Room,"Person_8,Person_9",,2,0,21,0,Sleeping
+2025-10-27 21:23:50.816470,Dining Room,"Person_6,Person_1,Person_10","Pet_1,Pet_5",3,2,21,0,Relaxing
+2025-10-27 21:23:55.816470,Study Room,Person_2,,1,0,21,0,Eating dinner
+2025-10-27 21:24:00.816470,Dining Room,Person_6,"Pet_1,Pet_5",1,2,21,0,Relaxing
+2025-10-27 21:24:05.816470,Garage,Person_8,Pet_1,1,1,21,0,Sleeping
+2025-10-27 21:24:10.816470,Kitchen,"Person_9,Person_10",,2,0,21,0,Eating dinner
+2025-10-27 21:24:15.816470,Balcony,"Person_3,Person_4,Person_8",Pet_5,3,1,21,0,Watching TV
+2025-10-27 21:24:20.816470,Garage,Person_4,"Pet_4,Pet_1",1,2,21,0,Eating dinner
+2025-10-27 21:24:25.816470,Bathroom,Person_10,,1,0,21,0,Eating dinner
+2025-10-27 21:24:30.816470,Living Room,Person_5,Pet_5,1,1,21,0,Reading a book
+2025-10-27 21:24:35.816470,Living Room,"Person_10,Person_2,Person_7",,3,0,21,0,Playing with pets
+2025-10-27 21:24:40.816470,Kitchen,"Person_5,Person_7,Person_1",Pet_3,3,1,21,0,Reading a book
+2025-10-27 21:24:45.816470,Garage,"Person_2,Person_3,Person_8",,3,0,21,0,Sleeping
+2025-10-27 21:24:50.816470,Living Room,"Person_8,Person_10,Person_6",,3,0,21,0,Playing with pets
+2025-10-27 21:24:55.816470,Dining Room,"Person_8,Person_6,Person_5","Pet_2,Pet_1",3,2,21,0,Sleeping
+2025-10-27 21:25:00.816470,Bathroom,Person_4,"Pet_4,Pet_2",1,2,21,0,Watching TV
+2025-10-27 21:25:05.816470,Dining Room,Person_8,Pet_4,1,1,21,0,Eating dinner
+2025-10-27 21:25:10.816470,Garage,"Person_5,Person_10",Pet_4,2,1,21,0,Eating dinner
+2025-10-27 21:25:15.816470,Study Room,"Person_2,Person_1,Person_7",,3,0,21,0,Relaxing
+2025-10-27 21:25:20.816470,Study Room,Person_9,,1,0,21,0,Watching TV
+2025-10-27 21:25:25.816470,Living Room,"Person_6,Person_9,Person_7",,3,0,21,0,Relaxing
+2025-10-27 21:25:30.816470,Balcony,"Person_8,Person_1,Person_10","Pet_1,Pet_5",3,2,21,0,Playing with pets
+2025-10-27 21:25:35.816470,Balcony,Person_9,,1,0,21,0,Sleeping
+2025-10-27 21:25:40.816470,Kitchen,"Person_10,Person_5",Pet_5,2,1,21,0,Reading a book
+2025-10-27 21:25:45.816470,Bathroom,"Person_9,Person_6,Person_1",Pet_1,3,1,21,0,Eating dinner
+2025-10-27 21:25:50.816470,Dining Room,Person_5,,1,0,21,0,Watching TV
+2025-10-27 21:25:55.816470,Dining Room,"Person_2,Person_6",Pet_4,2,1,21,0,Playing with pets
+2025-10-27 21:26:00.816470,Dining Room,"Person_3,Person_10,Person_9",Pet_5,3,1,21,0,Watching TV
+2025-10-27 21:26:05.816470,Dining Room,Person_6,,1,0,21,0,Playing with pets
+2025-10-27 21:26:10.816470,Bedroom,"Person_5,Person_6,Person_9","Pet_5,Pet_2",3,2,21,0,Playing with pets
+2025-10-27 21:26:15.816470,Bathroom,"Person_7,Person_2",,2,0,21,0,Playing with pets
+2025-10-27 21:26:20.816470,Kitchen,"Person_8,Person_1,Person_10",Pet_1,3,1,21,0,Eating dinner
+2025-10-27 21:26:25.816470,Bedroom,Person_7,,1,0,21,0,Relaxing
+2025-10-27 21:26:30.816470,Study Room,"Person_1,Person_10,Person_3","Pet_1,Pet_3",3,2,21,0,Eating dinner
+2025-10-27 21:26:35.816470,Living Room,Person_1,,1,0,21,0,Working
+2025-10-27 21:26:40.816470,Bathroom,"Person_10,Person_4,Person_2","Pet_4,Pet_2",3,2,21,0,Relaxing
+2025-10-27 21:26:45.816470,Bedroom,"Person_10,Person_6","Pet_4,Pet_2",2,2,21,0,Relaxing
+2025-10-27 21:26:50.816470,Study Room,"Person_3,Person_7,Person_2",Pet_1,3,1,21,0,Watching TV
+2025-10-27 21:26:55.816470,Balcony,Person_4,"Pet_3,Pet_4",1,2,21,0,Playing with pets
+2025-10-27 21:27:00.816470,Garage,"Person_6,Person_1,Person_3","Pet_3,Pet_4",3,2,21,0,Working
+2025-10-27 21:27:05.816470,Study Room,"Person_4,Person_7",,2,0,21,0,Relaxing
+2025-10-27 21:27:10.816470,Dining Room,Person_2,Pet_1,1,1,21,0,Sleeping
+2025-10-27 21:27:15.816470,Dining Room,Person_10,"Pet_4,Pet_5",1,2,21,0,Relaxing
+2025-10-27 21:27:20.816470,Garage,"Person_10,Person_1,Person_3","Pet_5,Pet_3",3,2,21,0,Watching TV
+2025-10-27 21:27:25.816470,Bathroom,Person_5,,1,0,21,0,Eating dinner
+2025-10-27 21:27:30.816470,Dining Room,Person_7,,1,0,21,0,Relaxing
+2025-10-27 21:27:35.816470,Dining Room,Person_4,Pet_2,1,1,21,0,Sleeping
+2025-10-27 21:27:40.816470,Balcony,Person_7,"Pet_3,Pet_1",1,2,21,0,Watching TV
+2025-10-27 21:27:45.816470,Dining Room,Person_4,,1,0,21,0,Eating dinner
+2025-10-27 21:27:50.816470,Dining Room,Person_1,"Pet_5,Pet_3",1,2,21,0,Sleeping
+2025-10-27 21:27:55.816470,Study Room,"Person_6,Person_8",,2,0,21,0,Relaxing
+2025-10-27 21:28:00.816470,Garage,Person_3,,1,0,21,0,Working
+2025-10-27 21:28:05.816470,Dining Room,"Person_4,Person_7,Person_1",,3,0,21,0,Playing with pets
+2025-10-27 21:28:10.816470,Living Room,"Person_2,Person_6","Pet_4,Pet_2",2,2,21,0,Reading a book
+2025-10-27 21:28:15.816470,Dining Room,"Person_10,Person_8","Pet_2,Pet_5",2,2,21,0,Relaxing
+2025-10-27 21:28:20.816470,Garage,Person_1,,1,0,21,0,Working
+2025-10-27 21:28:25.816470,Garage,"Person_7,Person_10,Person_2","Pet_3,Pet_2",3,2,21,0,Reading a book
+2025-10-27 21:28:30.816470,Garage,"Person_7,Person_4,Person_5",,3,0,21,0,Eating dinner
+2025-10-27 21:28:35.816470,Bathroom,"Person_7,Person_5",Pet_5,2,1,21,0,Reading a book
+2025-10-27 21:28:40.816470,Garage,"Person_4,Person_5,Person_6","Pet_4,Pet_3",3,2,21,0,Working
+2025-10-27 21:28:45.816470,Garage,"Person_5,Person_7,Person_1",Pet_3,3,1,21,0,Reading a book
+2025-10-27 21:28:50.816470,Balcony,"Person_5,Person_9","Pet_2,Pet_5",2,2,21,0,Reading a book
+2025-10-27 21:28:55.816470,Living Room,"Person_9,Person_5,Person_2","Pet_2,Pet_4",3,2,21,0,Relaxing
+2025-10-27 21:29:00.816470,Dining Room,"Person_4,Person_9",Pet_4,2,1,21,0,Relaxing
+2025-10-27 21:29:05.816470,Dining Room,Person_9,"Pet_4,Pet_5",1,2,21,0,Relaxing
+2025-10-27 21:29:10.816470,Balcony,"Person_7,Person_4",Pet_5,2,1,21,0,Eating dinner
+2025-10-27 21:29:15.816470,Bathroom,"Person_8,Person_9,Person_4",,3,0,21,0,Relaxing
+2025-10-27 21:29:20.816470,Living Room,"Person_3,Person_9,Person_6",Pet_3,3,1,21,0,Eating dinner
+2025-10-27 21:29:25.816470,Kitchen,"Person_6,Person_3",,2,0,21,0,Watching TV
+2025-10-27 21:29:30.816470,Balcony,"Person_7,Person_9,Person_8","Pet_4,Pet_5",3,2,21,0,Eating dinner
+2025-10-27 21:29:35.816470,Balcony,"Person_4,Person_8,Person_7",,3,0,21,0,Sleeping
+2025-10-27 21:29:40.816470,Kitchen,"Person_6,Person_8,Person_4",,3,0,21,0,Watching TV
+2025-10-27 21:29:45.816470,Study Room,"Person_8,Person_4",Pet_1,2,1,21,0,Sleeping
+2025-10-27 21:29:50.816470,Kitchen,"Person_3,Person_1,Person_6","Pet_5,Pet_3",3,2,21,0,Reading a book
+2025-10-27 21:29:55.816470,Bedroom,Person_5,"Pet_1,Pet_4",1,2,21,0,Reading a book
+2025-10-27 21:30:00.816470,Bathroom,"Person_10,Person_8,Person_5","Pet_1,Pet_4",3,2,21,0,Playing with pets
+2025-10-27 21:30:05.816470,Dining Room,"Person_2,Person_6,Person_8",Pet_3,3,1,21,0,Playing with pets
+2025-10-27 21:30:10.816470,Garage,Person_3,Pet_4,1,1,21,0,Sleeping
+2025-10-27 21:30:15.816470,Study Room,"Person_10,Person_3,Person_1","Pet_4,Pet_5",3,2,21,0,Eating dinner
+2025-10-27 21:30:20.816470,Bedroom,"Person_3,Person_1",,2,0,21,0,Eating dinner
+2025-10-27 21:30:25.816470,Balcony,Person_4,,1,0,21,0,Reading a book
+2025-10-27 21:30:30.816470,Bedroom,"Person_4,Person_1,Person_2","Pet_2,Pet_4",3,2,21,0,Working
+2025-10-27 21:30:35.816470,Bathroom,"Person_10,Person_2,Person_1","Pet_4,Pet_3",3,2,21,0,Relaxing
+2025-10-27 21:30:40.816470,Study Room,"Person_8,Person_5,Person_6","Pet_2,Pet_3",3,2,21,0,Relaxing
+2025-10-27 21:30:45.816470,Living Room,"Person_2,Person_1,Person_10",,3,0,21,0,Playing with pets
+2025-10-27 21:30:50.816470,Bathroom,"Person_2,Person_10,Person_8",Pet_4,3,1,21,0,Playing with pets
+2025-10-27 21:30:55.816470,Kitchen,"Person_10,Person_1",Pet_5,2,1,21,0,Sleeping
+2025-10-27 21:31:00.816470,Garage,"Person_7,Person_10","Pet_3,Pet_5",2,2,21,0,Watching TV
+2025-10-27 21:31:05.816470,Bedroom,Person_8,,1,0,21,0,Relaxing
+2025-10-27 21:31:10.816470,Bathroom,Person_6,,1,0,21,0,Reading a book
+2025-10-27 21:31:15.816470,Dining Room,"Person_3,Person_1","Pet_2,Pet_1",2,2,21,0,Working
+2025-10-27 21:31:20.816470,Dining Room,Person_5,Pet_2,1,1,21,0,Sleeping
+2025-10-27 21:31:25.816470,Living Room,"Person_6,Person_4",,2,0,21,0,Working
+2025-10-27 21:31:30.816470,Dining Room,"Person_6,Person_5,Person_8",,3,0,21,0,Playing with pets
+2025-10-27 21:31:35.816470,Garage,Person_3,,1,0,21,0,Working
+2025-10-27 21:31:40.816470,Balcony,Person_8,"Pet_5,Pet_1",1,2,21,0,Relaxing
+2025-10-27 21:31:45.816470,Study Room,"Person_7,Person_9,Person_8",,3,0,21,0,Working
+2025-10-27 21:31:50.816470,Bathroom,"Person_1,Person_4",,2,0,21,0,Relaxing
+2025-10-27 21:31:55.816470,Bathroom,"Person_10,Person_5,Person_7",,3,0,21,0,Playing with pets
+2025-10-27 21:32:00.816470,Bathroom,"Person_3,Person_10,Person_9",Pet_2,3,1,21,0,Playing with pets
+2025-10-27 21:32:05.816470,Bathroom,Person_7,,1,0,21,0,Playing with pets
+2025-10-27 21:32:10.816470,Balcony,"Person_2,Person_7,Person_6","Pet_3,Pet_2",3,2,21,0,Playing with pets
+2025-10-27 21:32:15.816470,Balcony,"Person_1,Person_6",,2,0,21,0,Sleeping
+2025-10-27 21:32:20.816470,Dining Room,"Person_10,Person_3,Person_4",,3,0,21,0,Playing with pets
+2025-10-27 21:32:25.816470,Study Room,"Person_4,Person_1","Pet_5,Pet_2",2,2,21,0,Reading a book
+2025-10-27 21:32:30.816470,Dining Room,"Person_2,Person_7",Pet_1,2,1,21,0,Relaxing
+2025-10-27 21:32:35.816470,Kitchen,Person_3,"Pet_5,Pet_1",1,2,21,0,Watching TV
+2025-10-27 21:32:40.816470,Bathroom,"Person_2,Person_8,Person_4",Pet_5,3,1,21,0,Reading a book
+2025-10-27 21:32:45.816470,Bathroom,"Person_6,Person_9,Person_10",,3,0,21,0,Sleeping
+2025-10-27 21:32:50.816470,Balcony,"Person_5,Person_6","Pet_2,Pet_5",2,2,21,0,Reading a book
+2025-10-27 21:32:55.816470,Bathroom,"Person_8,Person_2",Pet_3,2,1,21,0,Reading a book
+2025-10-27 21:33:00.816470,Bedroom,"Person_3,Person_4","Pet_5,Pet_2",2,2,21,0,Relaxing
+2025-10-27 21:33:05.816470,Garage,Person_8,"Pet_2,Pet_1",1,2,21,0,Reading a book
+2025-10-27 21:33:10.816470,Garage,Person_4,"Pet_2,Pet_3",1,2,21,0,Eating dinner
+2025-10-27 21:33:15.816470,Study Room,"Person_9,Person_6,Person_5",,3,0,21,0,Sleeping
+2025-10-27 21:33:20.816470,Bedroom,"Person_4,Person_6,Person_5",Pet_3,3,1,21,0,Eating dinner
+2025-10-27 21:33:25.816470,Dining Room,"Person_1,Person_7,Person_9","Pet_1,Pet_5",3,2,21,0,Sleeping
+2025-10-27 21:33:30.816470,Living Room,"Person_5,Person_6,Person_8",Pet_1,3,1,21,0,Relaxing
+2025-10-27 21:33:35.816470,Living Room,"Person_9,Person_1",Pet_2,2,1,21,0,Eating dinner
+2025-10-27 21:33:40.816470,Dining Room,Person_8,,1,0,21,0,Working
+2025-10-27 21:33:45.816470,Kitchen,"Person_6,Person_4,Person_8",,3,0,21,0,Working
+2025-10-27 21:33:50.816470,Bathroom,Person_3,,1,0,21,0,Playing with pets
+2025-10-27 21:33:55.816470,Dining Room,"Person_3,Person_9","Pet_4,Pet_5",2,2,21,0,Reading a book
+2025-10-27 21:34:00.816470,Dining Room,"Person_2,Person_7",Pet_4,2,1,21,0,Playing with pets
+2025-10-27 21:34:05.816470,Study Room,"Person_6,Person_9,Person_3","Pet_2,Pet_4",3,2,21,0,Playing with pets
+2025-10-27 21:34:10.816470,Balcony,"Person_2,Person_4",Pet_4,2,1,21,0,Relaxing
+2025-10-27 21:34:15.816470,Balcony,"Person_9,Person_2",,2,0,21,0,Working
+2025-10-27 21:34:20.816470,Bedroom,"Person_10,Person_3,Person_7",,3,0,21,0,Relaxing
+2025-10-27 21:34:25.816470,Bathroom,"Person_4,Person_10,Person_8",,3,0,21,0,Relaxing
+2025-10-27 21:34:30.816470,Garage,"Person_6,Person_10",Pet_1,2,1,21,0,Watching TV
+2025-10-27 21:34:35.816470,Balcony,Person_4,,1,0,21,0,Sleeping
+2025-10-27 21:34:40.816470,Kitchen,"Person_8,Person_9","Pet_2,Pet_1",2,2,21,0,Playing with pets
+2025-10-27 21:34:45.816470,Balcony,"Person_7,Person_5",,2,0,21,0,Reading a book
+2025-10-27 21:34:50.816470,Kitchen,Person_4,Pet_2,1,1,21,0,Relaxing
+2025-10-27 21:34:55.816470,Bedroom,"Person_7,Person_10",Pet_1,2,1,21,0,Reading a book
+2025-10-27 21:35:00.816470,Bathroom,"Person_3,Person_9,Person_1",,3,0,21,0,Sleeping
+2025-10-27 21:35:05.816470,Bathroom,"Person_7,Person_5",Pet_2,2,1,21,0,Watching TV
+2025-10-27 21:35:10.816470,Study Room,Person_3,,1,0,21,0,Relaxing
+2025-10-27 21:35:15.816470,Living Room,"Person_8,Person_2",Pet_5,2,1,21,0,Working
+2025-10-27 21:35:20.816470,Kitchen,"Person_1,Person_2,Person_7",,3,0,21,0,Working
+2025-10-27 21:35:25.816470,Dining Room,"Person_9,Person_5","Pet_4,Pet_3",2,2,21,0,Playing with pets
+2025-10-27 21:35:30.816470,Living Room,Person_2,Pet_5,1,1,21,0,Reading a book
+2025-10-27 21:35:35.816470,Kitchen,"Person_5,Person_7","Pet_1,Pet_5",2,2,21,0,Reading a book
+2025-10-27 21:35:40.816470,Balcony,"Person_4,Person_7",Pet_5,2,1,21,0,Relaxing
+2025-10-27 21:35:45.816470,Garage,"Person_6,Person_9,Person_1",Pet_4,3,1,21,0,Eating dinner
+2025-10-27 21:35:50.816470,Bathroom,"Person_6,Person_7","Pet_1,Pet_2",2,2,21,0,Watching TV
+2025-10-27 21:35:55.816470,Bathroom,"Person_3,Person_1",,2,0,21,0,Watching TV
+2025-10-27 21:36:00.816470,Study Room,Person_7,,1,0,21,0,Working
+2025-10-27 21:36:05.816470,Kitchen,"Person_9,Person_2",Pet_2,2,1,21,0,Relaxing
+2025-10-27 21:36:10.816470,Kitchen,"Person_5,Person_9","Pet_1,Pet_3",2,2,21,0,Eating dinner
+2025-10-27 21:36:15.816470,Kitchen,"Person_9,Person_3",,2,0,21,0,Watching TV
+2025-10-27 21:36:20.816470,Garage,"Person_5,Person_2","Pet_5,Pet_2",2,2,21,0,Working
+2025-10-27 21:36:25.816470,Bathroom,"Person_1,Person_5",,2,0,21,0,Reading a book
+2025-10-27 21:36:30.816470,Bathroom,"Person_10,Person_7,Person_4",Pet_1,3,1,21,0,Sleeping
+2025-10-27 21:36:35.816470,Balcony,Person_8,,1,0,21,0,Watching TV
+2025-10-27 21:36:40.816470,Living Room,Person_4,,1,0,21,0,Working
+2025-10-27 21:36:45.816470,Study Room,"Person_3,Person_4",,2,0,21,0,Playing with pets
+2025-10-27 21:36:50.816470,Study Room,Person_10,"Pet_4,Pet_1",1,2,21,0,Playing with pets
+2025-10-27 21:36:55.816470,Living Room,"Person_6,Person_8","Pet_4,Pet_2",2,2,21,0,Sleeping
+2025-10-27 21:37:00.816470,Dining Room,Person_3,,1,0,21,0,Sleeping
+2025-10-27 21:37:05.816470,Living Room,Person_2,Pet_5,1,1,21,0,Playing with pets
+2025-10-27 21:37:10.816470,Bathroom,"Person_5,Person_2,Person_8",,3,0,21,0,Playing with pets
+2025-10-27 21:37:15.816470,Bathroom,"Person_5,Person_7,Person_2","Pet_1,Pet_4",3,2,21,0,Eating dinner
+2025-10-27 21:37:20.816470,Bedroom,Person_6,"Pet_5,Pet_4",1,2,21,0,Playing with pets
+2025-10-27 21:37:25.816470,Study Room,"Person_9,Person_6,Person_2",Pet_4,3,1,21,0,Eating dinner
+2025-10-27 21:37:30.816470,Dining Room,Person_10,,1,0,21,0,Watching TV
+2025-10-27 21:37:35.816470,Bedroom,Person_7,"Pet_3,Pet_5",1,2,21,0,Playing with pets
+2025-10-27 21:37:40.816470,Bedroom,Person_3,Pet_4,1,1,21,0,Relaxing
+2025-10-27 21:37:45.816470,Bedroom,"Person_3,Person_6,Person_2",,3,0,21,0,Working
+2025-10-27 21:37:50.816470,Study Room,"Person_1,Person_2,Person_9",,3,0,21,0,Reading a book
+2025-10-27 21:37:55.816470,Kitchen,"Person_9,Person_1",Pet_5,2,1,21,0,Working
+2025-10-27 21:38:00.816470,Bathroom,"Person_9,Person_2",,2,0,21,0,Eating dinner
+2025-10-27 21:38:05.816470,Study Room,Person_3,Pet_1,1,1,21,0,Relaxing
+2025-10-27 21:38:10.816470,Balcony,Person_10,"Pet_4,Pet_3",1,2,21,0,Playing with pets
+2025-10-27 21:38:15.816470,Dining Room,"Person_3,Person_5",Pet_4,2,1,21,0,Sleeping
+2025-10-27 21:38:20.816470,Garage,Person_4,,1,0,21,0,Working
+2025-10-27 21:38:25.816470,Balcony,Person_2,"Pet_3,Pet_5",1,2,21,0,Watching TV
+2025-10-27 21:38:30.816470,Bathroom,"Person_6,Person_7",,2,0,21,0,Eating dinner
+2025-10-27 21:38:35.816470,Garage,"Person_3,Person_5","Pet_1,Pet_4",2,2,21,0,Working
+2025-10-27 21:38:40.816470,Garage,Person_10,,1,0,21,0,Working
+2025-10-27 21:38:45.816470,Dining Room,"Person_5,Person_9","Pet_1,Pet_2",2,2,21,0,Reading a book
+2025-10-27 21:38:50.816470,Living Room,"Person_5,Person_2","Pet_5,Pet_1",2,2,21,0,Reading a book
+2025-10-27 21:38:55.816470,Dining Room,"Person_7,Person_5",,2,0,21,0,Playing with pets
+2025-10-27 21:39:00.816470,Living Room,"Person_10,Person_5,Person_3","Pet_3,Pet_4",3,2,21,0,Sleeping
+2025-10-27 21:39:05.816470,Study Room,"Person_3,Person_6,Person_9","Pet_2,Pet_4",3,2,21,0,Working
+2025-10-27 21:39:10.816470,Kitchen,"Person_1,Person_9,Person_2","Pet_3,Pet_5",3,2,21,0,Eating dinner
+2025-10-27 21:39:15.816470,Study Room,Person_1,,1,0,21,0,Working
+2025-10-27 21:39:20.816470,Bedroom,"Person_7,Person_9",Pet_2,2,1,21,0,Eating dinner
+2025-10-27 21:39:25.816470,Bathroom,"Person_1,Person_7",,2,0,21,0,Playing with pets
+2025-10-27 21:39:30.816470,Living Room,"Person_5,Person_3,Person_4",Pet_2,3,1,21,0,Sleeping
+2025-10-27 21:39:35.816470,Kitchen,Person_5,,1,0,21,0,Relaxing
+2025-10-27 21:39:40.816470,Bedroom,"Person_1,Person_4,Person_6",,3,0,21,0,Working
+2025-10-27 21:39:45.816470,Living Room,"Person_9,Person_10",Pet_1,2,1,21,0,Watching TV
+2025-10-27 21:39:50.816470,Bedroom,"Person_7,Person_6,Person_9",Pet_3,3,1,21,0,Sleeping
+2025-10-27 21:39:55.816470,Garage,"Person_8,Person_5",Pet_2,2,1,21,0,Reading a book
+2025-10-27 21:40:00.816470,Study Room,"Person_8,Person_10,Person_3","Pet_2,Pet_4",3,2,21,0,Relaxing
+2025-10-27 21:40:05.816470,Study Room,Person_7,"Pet_2,Pet_3",1,2,21,0,Working
+2025-10-27 21:40:10.816470,Study Room,Person_7,Pet_2,1,1,21,0,Reading a book
+2025-10-27 21:40:15.816470,Living Room,"Person_3,Person_5,Person_8",,3,0,21,0,Watching TV
+2025-10-27 21:40:20.816470,Bathroom,"Person_6,Person_4",,2,0,21,0,Relaxing
+2025-10-27 21:40:25.816470,Study Room,"Person_4,Person_6,Person_5",Pet_1,3,1,21,0,Sleeping
+2025-10-27 21:40:30.816470,Dining Room,"Person_7,Person_2",Pet_2,2,1,21,0,Working
+2025-10-27 21:40:35.816470,Bedroom,Person_2,"Pet_4,Pet_3",1,2,21,0,Relaxing
+2025-10-27 21:40:40.816470,Kitchen,"Person_4,Person_9",Pet_1,2,1,21,0,Working
+2025-10-27 21:40:45.816470,Garage,"Person_4,Person_5",,2,0,21,0,Relaxing
+2025-10-27 21:40:50.816470,Study Room,"Person_2,Person_10,Person_5",Pet_2,3,1,21,0,Reading a book
+2025-10-27 21:40:55.816470,Kitchen,"Person_6,Person_1,Person_8",,3,0,21,0,Working
+2025-10-27 21:41:00.816470,Study Room,Person_2,"Pet_3,Pet_5",1,2,21,0,Working
+2025-10-27 21:41:05.816470,Dining Room,"Person_10,Person_2,Person_9","Pet_4,Pet_3",3,2,21,0,Watching TV
+2025-10-27 21:41:10.816470,Kitchen,Person_5,Pet_1,1,1,21,0,Playing with pets
+2025-10-27 21:41:15.816470,Balcony,Person_7,Pet_1,1,1,21,0,Watching TV
+2025-10-27 21:41:20.816470,Bathroom,Person_2,"Pet_3,Pet_5",1,2,21,0,Sleeping
+2025-10-27 21:41:25.816470,Dining Room,"Person_2,Person_7","Pet_2,Pet_4",2,2,21,0,Relaxing
+2025-10-27 21:41:30.816470,Study Room,"Person_9,Person_8",,2,0,21,0,Playing with pets
+2025-10-27 21:41:35.816470,Kitchen,Person_3,"Pet_4,Pet_5",1,2,21,0,Relaxing
+2025-10-27 21:41:40.816470,Dining Room,"Person_5,Person_3,Person_8",,3,0,21,0,Playing with pets
+2025-10-27 21:41:45.816470,Study Room,"Person_3,Person_9",Pet_4,2,1,21,0,Working
+2025-10-27 21:41:50.816470,Bathroom,"Person_1,Person_3",,2,0,21,0,Sleeping
+2025-10-27 21:41:55.816470,Dining Room,"Person_8,Person_2,Person_7",,3,0,21,0,Eating dinner
+2025-10-27 21:42:00.816470,Living Room,Person_2,,1,0,21,0,Reading a book
+2025-10-27 21:42:05.816470,Living Room,"Person_6,Person_4,Person_3","Pet_2,Pet_4",3,2,21,0,Relaxing
+2025-10-27 21:42:10.816470,Living Room,"Person_8,Person_3",,2,0,21,0,Reading a book
+2025-10-27 21:42:15.816470,Bedroom,"Person_7,Person_6","Pet_5,Pet_2",2,2,21,0,Working
+2025-10-27 21:42:20.816470,Kitchen,"Person_2,Person_9,Person_5","Pet_4,Pet_2",3,2,21,0,Working
+2025-10-27 21:42:25.816470,Living Room,Person_4,Pet_4,1,1,21,0,Reading a book
+2025-10-27 21:42:30.816470,Living Room,"Person_9,Person_10","Pet_1,Pet_4",2,2,21,0,Working
+2025-10-27 21:42:35.816470,Bedroom,"Person_6,Person_8,Person_9",,3,0,21,0,Eating dinner
+2025-10-27 21:42:40.816470,Dining Room,"Person_1,Person_3,Person_7","Pet_1,Pet_5",3,2,21,0,Eating dinner
+2025-10-27 21:42:45.816470,Bedroom,Person_5,Pet_1,1,1,21,0,Eating dinner
+2025-10-27 21:42:50.816470,Garage,"Person_4,Person_6","Pet_2,Pet_3",2,2,21,0,Eating dinner
+2025-10-27 21:42:55.816470,Bedroom,"Person_1,Person_10",Pet_2,2,1,21,0,Sleeping
+2025-10-27 21:43:00.816470,Dining Room,"Person_5,Person_8","Pet_1,Pet_5",2,2,21,0,Watching TV
+2025-10-27 21:43:05.816470,Dining Room,"Person_5,Person_2",Pet_2,2,1,21,0,Relaxing
+2025-10-27 21:43:10.816470,Garage,Person_10,,1,0,21,0,Reading a book
+2025-10-27 21:43:15.816470,Study Room,Person_4,,1,0,21,0,Sleeping
+2025-10-27 21:43:20.816470,Study Room,"Person_7,Person_2","Pet_2,Pet_3",2,2,21,0,Sleeping
+2025-10-27 21:43:25.816470,Bedroom,"Person_1,Person_2,Person_10","Pet_3,Pet_4",3,2,21,0,Reading a book
+2025-10-27 21:43:30.816470,Dining Room,"Person_3,Person_1","Pet_2,Pet_1",2,2,21,0,Working
+2025-10-27 21:43:35.816470,Kitchen,"Person_5,Person_7,Person_3","Pet_2,Pet_3",3,2,21,0,Playing with pets
+2025-10-27 21:43:40.816470,Bathroom,Person_1,"Pet_4,Pet_5",1,2,21,0,Reading a book
+2025-10-27 21:43:45.816470,Study Room,"Person_4,Person_8,Person_3","Pet_3,Pet_1",3,2,21,0,Reading a book
+2025-10-27 21:43:50.816470,Dining Room,Person_3,,1,0,21,0,Playing with pets
+2025-10-27 21:43:55.816470,Bathroom,"Person_7,Person_5,Person_8",,3,0,21,0,Relaxing
+2025-10-27 21:44:00.816470,Living Room,"Person_2,Person_5","Pet_1,Pet_3",2,2,21,0,Sleeping
+2025-10-27 21:44:05.816470,Balcony,"Person_10,Person_9",,2,0,21,0,Relaxing
+2025-10-27 21:44:10.816470,Bathroom,"Person_1,Person_4",,2,0,21,0,Relaxing
+2025-10-27 21:44:15.816470,Garage,"Person_7,Person_6",,2,0,21,0,Relaxing
+2025-10-27 21:44:20.816470,Garage,"Person_6,Person_9,Person_3",,3,0,21,0,Playing with pets
+2025-10-27 21:44:25.816470,Garage,Person_8,,1,0,21,0,Relaxing
+2025-10-27 21:44:30.816470,Dining Room,"Person_5,Person_2",Pet_1,2,1,21,0,Reading a book
+2025-10-27 21:44:35.816470,Living Room,"Person_9,Person_7,Person_5","Pet_1,Pet_3",3,2,21,0,Eating dinner
+2025-10-27 21:44:40.816470,Dining Room,Person_6,,1,0,21,0,Watching TV
+2025-10-27 21:44:45.816470,Garage,"Person_3,Person_1",Pet_5,2,1,21,0,Working
+2025-10-27 21:44:50.816470,Study Room,Person_10,,1,0,21,0,Reading a book
+2025-10-27 21:44:55.816470,Garage,"Person_4,Person_7,Person_6",Pet_1,3,1,21,0,Playing with pets
+2025-10-27 21:45:00.816470,Dining Room,Person_4,,1,0,21,0,Playing with pets
+2025-10-27 21:45:05.816470,Study Room,"Person_8,Person_9",,2,0,21,0,Watching TV
+2025-10-27 21:45:10.816470,Kitchen,"Person_6,Person_1","Pet_1,Pet_3",2,2,21,0,Working
+2025-10-27 21:45:15.816470,Living Room,"Person_1,Person_7","Pet_1,Pet_5",2,2,21,0,Reading a book
+2025-10-27 21:45:20.816470,Kitchen,"Person_7,Person_6,Person_10",,3,0,21,0,Reading a book
+2025-10-27 21:45:25.816470,Kitchen,Person_9,,1,0,21,0,Watching TV
+2025-10-27 21:45:30.816470,Bedroom,"Person_5,Person_6",Pet_1,2,1,21,0,Reading a book
+2025-10-27 21:45:35.816470,Garage,"Person_4,Person_9,Person_6",,3,0,21,0,Eating dinner
+2025-10-27 21:45:40.816470,Bathroom,"Person_2,Person_8,Person_10",Pet_5,3,1,21,0,Watching TV
+2025-10-27 21:45:45.816470,Kitchen,"Person_6,Person_5,Person_2","Pet_2,Pet_4",3,2,21,0,Relaxing
+2025-10-27 21:45:50.816470,Bedroom,Person_4,"Pet_3,Pet_1",1,2,21,0,Watching TV
+2025-10-27 21:45:55.816470,Bedroom,"Person_9,Person_1",Pet_1,2,1,21,0,Sleeping
+2025-10-27 21:46:00.816470,Bedroom,Person_8,"Pet_2,Pet_4",1,2,21,0,Eating dinner
+2025-10-27 21:46:05.816470,Bedroom,Person_7,,1,0,21,0,Reading a book
+2025-10-27 21:46:10.816470,Balcony,"Person_2,Person_4",,2,0,21,0,Sleeping
+2025-10-27 21:46:15.816470,Living Room,"Person_5,Person_8",,2,0,21,0,Reading a book
+2025-10-27 21:46:20.816470,Study Room,"Person_7,Person_1","Pet_2,Pet_3",2,2,21,0,Reading a book
+2025-10-27 21:46:25.816470,Balcony,Person_6,Pet_1,1,1,21,0,Reading a book
+2025-10-27 21:46:30.816470,Bedroom,"Person_2,Person_5","Pet_1,Pet_3",2,2,21,0,Watching TV
+2025-10-27 21:46:35.816470,Balcony,"Person_4,Person_7",,2,0,21,0,Eating dinner
+2025-10-27 21:46:40.816470,Living Room,Person_4,"Pet_5,Pet_2",1,2,21,0,Reading a book
+2025-10-27 21:46:45.816470,Living Room,"Person_10,Person_2",Pet_3,2,1,21,0,Eating dinner
+2025-10-27 21:46:50.816470,Bathroom,"Person_9,Person_2,Person_3",,3,0,21,0,Playing with pets
+2025-10-27 21:46:55.816470,Balcony,"Person_10,Person_5,Person_1",,3,0,21,0,Watching TV
+2025-10-27 21:47:00.816470,Garage,"Person_5,Person_8,Person_6",,3,0,21,0,Watching TV
+2025-10-27 21:47:05.816470,Balcony,"Person_4,Person_7","Pet_5,Pet_1",2,2,21,0,Working
+2025-10-27 21:47:10.816470,Balcony,Person_7,Pet_1,1,1,21,0,Watching TV
+2025-10-27 21:47:15.816470,Bedroom,Person_10,,1,0,21,0,Sleeping
+2025-10-27 21:47:20.816470,Study Room,"Person_1,Person_7",,2,0,21,0,Working
+2025-10-27 21:47:25.816470,Bathroom,"Person_10,Person_3",,2,0,21,0,Watching TV
+2025-10-27 21:47:30.816470,Bathroom,Person_1,"Pet_5,Pet_1",1,2,21,0,Watching TV
+2025-10-27 21:47:35.816470,Living Room,Person_4,Pet_3,1,1,21,0,Working
+2025-10-27 21:47:40.816470,Study Room,Person_4,Pet_3,1,1,21,0,Eating dinner
+2025-10-27 21:47:45.816470,Bedroom,"Person_9,Person_2",Pet_2,2,1,21,0,Watching TV
+2025-10-27 21:47:50.816470,Balcony,Person_3,,1,0,21,0,Sleeping
+2025-10-27 21:47:55.816470,Dining Room,"Person_9,Person_4,Person_7","Pet_3,Pet_4",3,2,21,0,Playing with pets
+2025-10-27 21:48:00.816470,Living Room,"Person_1,Person_2,Person_6","Pet_1,Pet_5",3,2,21,0,Eating dinner
+2025-10-27 21:48:05.816470,Bathroom,"Person_9,Person_3,Person_4",,3,0,21,0,Playing with pets
+2025-10-27 21:48:10.816470,Bathroom,"Person_4,Person_8",,2,0,21,0,Working
+2025-10-27 21:48:15.816470,Living Room,"Person_4,Person_7","Pet_1,Pet_2",2,2,21,0,Working
+2025-10-27 21:48:20.816470,Bathroom,Person_6,Pet_4,1,1,21,0,Eating dinner
+2025-10-27 21:48:25.816470,Garage,"Person_2,Person_5",Pet_5,2,1,21,0,Watching TV
+2025-10-27 21:48:30.816470,Garage,Person_10,,1,0,21,0,Eating dinner
+2025-10-27 21:48:35.816470,Study Room,"Person_4,Person_10,Person_1","Pet_1,Pet_5",3,2,21,0,Relaxing
+2025-10-27 21:48:40.816470,Study Room,"Person_4,Person_10,Person_8","Pet_1,Pet_5",3,2,21,0,Watching TV
+2025-10-27 21:48:45.816470,Garage,"Person_8,Person_9,Person_6","Pet_2,Pet_4",3,2,21,0,Watching TV
+2025-10-27 21:48:50.816470,Balcony,"Person_5,Person_7","Pet_3,Pet_1",2,2,21,0,Reading a book
+2025-10-27 21:48:55.816470,Dining Room,"Person_8,Person_5,Person_2","Pet_3,Pet_2",3,2,21,0,Watching TV
+2025-10-27 21:49:00.816470,Bathroom,Person_5,,1,0,21,0,Watching TV
+2025-10-27 21:49:05.816470,Study Room,"Person_7,Person_2",Pet_3,2,1,21,0,Relaxing
+2025-10-27 21:49:10.816470,Balcony,Person_2,,1,0,21,0,Watching TV
+2025-10-27 21:49:15.816470,Study Room,Person_6,Pet_4,1,1,21,0,Reading a book
+2025-10-27 21:49:20.816470,Bathroom,"Person_6,Person_8,Person_5",Pet_4,3,1,21,0,Working
+2025-10-27 21:49:25.816470,Garage,Person_10,,1,0,21,0,Eating dinner
+2025-10-27 21:49:30.816470,Balcony,Person_4,,1,0,21,0,Playing with pets
+2025-10-27 21:49:35.816470,Kitchen,Person_4,"Pet_2,Pet_4",1,2,21,0,Working
+2025-10-27 21:49:40.816470,Bathroom,"Person_6,Person_9",,2,0,21,0,Sleeping
+2025-10-27 21:49:45.816470,Balcony,Person_2,Pet_1,1,1,21,0,Relaxing
+2025-10-27 21:49:50.816470,Dining Room,"Person_4,Person_3,Person_2","Pet_5,Pet_4",3,2,21,0,Playing with pets
+2025-10-27 21:49:55.816470,Bedroom,"Person_5,Person_6,Person_2","Pet_1,Pet_3",3,2,21,0,Watching TV
+2025-10-27 21:50:00.816470,Dining Room,Person_3,,1,0,21,0,Working
+2025-10-27 21:50:05.816470,Living Room,"Person_4,Person_5,Person_10",,3,0,21,0,Sleeping
+2025-10-27 21:50:10.816470,Study Room,"Person_1,Person_8",Pet_1,2,1,21,0,Relaxing
+2025-10-27 21:50:15.816470,Garage,"Person_10,Person_6,Person_1",,3,0,21,0,Reading a book
+2025-10-27 21:50:20.816470,Garage,"Person_6,Person_5",,2,0,21,0,Relaxing
+2025-10-27 21:50:25.816470,Bedroom,Person_6,Pet_1,1,1,21,0,Eating dinner
+2025-10-27 21:50:30.816470,Balcony,"Person_7,Person_2",,2,0,21,0,Playing with pets
+2025-10-27 21:50:35.816470,Bedroom,"Person_5,Person_7,Person_9",,3,0,21,0,Reading a book
+2025-10-27 21:50:40.816470,Balcony,Person_8,Pet_2,1,1,21,0,Watching TV
+2025-10-27 21:50:45.816470,Bathroom,Person_9,Pet_4,1,1,21,0,Watching TV
+2025-10-27 21:50:50.816470,Study Room,"Person_1,Person_7",Pet_2,2,1,21,0,Relaxing
+2025-10-27 21:50:55.816470,Living Room,"Person_5,Person_9","Pet_3,Pet_2",2,2,21,0,Eating dinner
+2025-10-27 21:51:00.816470,Garage,Person_10,,1,0,21,0,Working
+2025-10-27 21:51:05.816470,Balcony,Person_2,,1,0,21,0,Working
+2025-10-27 21:51:10.816470,Kitchen,"Person_5,Person_8",,2,0,21,0,Sleeping
+2025-10-27 21:51:15.816470,Bathroom,"Person_10,Person_6,Person_7","Pet_5,Pet_2",3,2,21,0,Sleeping
+2025-10-27 21:51:20.816470,Garage,"Person_2,Person_8",Pet_3,2,1,21,0,Eating dinner
+2025-10-27 21:51:25.816470,Garage,Person_8,Pet_5,1,1,21,0,Watching TV
+2025-10-27 21:51:30.816470,Dining Room,Person_2,,1,0,21,0,Watching TV
+2025-10-27 21:51:35.816470,Garage,"Person_5,Person_2","Pet_5,Pet_4",2,2,21,0,Relaxing
+2025-10-27 21:51:40.816470,Kitchen,Person_8,Pet_2,1,1,21,0,Working
+2025-10-27 21:51:45.816470,Living Room,Person_1,"Pet_3,Pet_4",1,2,21,0,Watching TV
+2025-10-27 21:51:50.816470,Balcony,"Person_7,Person_6","Pet_4,Pet_5",2,2,21,0,Working
+2025-10-27 21:51:55.816470,Dining Room,"Person_1,Person_8,Person_4",,3,0,21,0,Eating dinner
+2025-10-27 21:52:00.816470,Balcony,"Person_6,Person_8",Pet_4,2,1,21,0,Watching TV
+2025-10-27 21:52:05.816470,Balcony,"Person_8,Person_10",Pet_2,2,1,21,0,Working
+2025-10-27 21:52:10.816470,Living Room,"Person_5,Person_9,Person_4",,3,0,21,0,Sleeping
+2025-10-27 21:52:15.816470,Bedroom,"Person_7,Person_6",,2,0,21,0,Working
+2025-10-27 21:52:20.816470,Study Room,Person_1,Pet_3,1,1,21,0,Watching TV
+2025-10-27 21:52:25.816470,Dining Room,"Person_9,Person_8","Pet_3,Pet_5",2,2,21,0,Playing with pets
+2025-10-27 21:52:30.816470,Bedroom,"Person_8,Person_3",,2,0,21,0,Sleeping
+2025-10-27 21:52:35.816470,Bedroom,"Person_7,Person_6",,2,0,21,0,Relaxing
+2025-10-27 21:52:40.816470,Bedroom,Person_5,,1,0,21,0,Eating dinner
+2025-10-27 21:52:45.816470,Dining Room,"Person_4,Person_8",Pet_3,2,1,21,0,Watching TV
+2025-10-27 21:52:50.816470,Garage,Person_1,Pet_1,1,1,21,0,Playing with pets
+2025-10-27 21:52:55.816470,Balcony,Person_1,Pet_4,1,1,21,0,Reading a book
+2025-10-27 21:53:00.816470,Study Room,"Person_10,Person_7",,2,0,21,0,Playing with pets
+2025-10-27 21:53:05.816470,Living Room,Person_7,Pet_5,1,1,21,0,Reading a book
+2025-10-27 21:53:10.816470,Dining Room,"Person_8,Person_3",Pet_2,2,1,21,0,Working
+2025-10-27 21:53:15.816470,Kitchen,Person_1,,1,0,21,0,Playing with pets
+2025-10-27 21:53:20.816470,Balcony,Person_8,,1,0,21,0,Eating dinner
+2025-10-27 21:53:25.816470,Living Room,Person_7,,1,0,21,0,Working
+2025-10-27 21:53:30.816470,Garage,Person_5,"Pet_5,Pet_3",1,2,21,0,Working
+2025-10-27 21:53:35.816470,Bedroom,Person_2,"Pet_3,Pet_2",1,2,21,0,Watching TV
+2025-10-27 21:53:40.816470,Study Room,"Person_2,Person_8,Person_9","Pet_2,Pet_1",3,2,21,0,Playing with pets
+2025-10-27 21:53:45.816470,Dining Room,Person_9,,1,0,21,0,Sleeping
+2025-10-27 21:53:50.816470,Garage,Person_1,"Pet_3,Pet_1",1,2,21,0,Relaxing
+2025-10-27 21:53:55.816470,Bedroom,"Person_8,Person_6",Pet_3,2,1,21,0,Working
+2025-10-27 21:54:00.816470,Dining Room,"Person_9,Person_1",Pet_2,2,1,21,0,Playing with pets
+2025-10-27 21:54:05.816470,Garage,"Person_3,Person_9,Person_10","Pet_1,Pet_5",3,2,21,0,Watching TV
+2025-10-27 21:54:10.816470,Bedroom,"Person_6,Person_9","Pet_3,Pet_5",2,2,21,0,Playing with pets
+2025-10-27 21:54:15.816470,Dining Room,Person_7,"Pet_1,Pet_5",1,2,21,0,Sleeping
+2025-10-27 21:54:20.816470,Balcony,"Person_10,Person_9","Pet_1,Pet_2",2,2,21,0,Working
+2025-10-27 21:54:25.816470,Bathroom,"Person_9,Person_7","Pet_1,Pet_4",2,2,21,0,Relaxing
+2025-10-27 21:54:30.816470,Study Room,"Person_9,Person_5",Pet_2,2,1,21,0,Working
+2025-10-27 21:54:35.816470,Study Room,Person_7,Pet_1,1,1,21,0,Eating dinner
+2025-10-27 21:54:40.816470,Bedroom,"Person_3,Person_5,Person_10","Pet_3,Pet_5",3,2,21,0,Working
+2025-10-27 21:54:45.816470,Living Room,"Person_7,Person_4,Person_6","Pet_1,Pet_5",3,2,21,0,Eating dinner
+2025-10-27 21:54:50.816470,Bathroom,Person_9,,1,0,21,0,Eating dinner
+2025-10-27 21:54:55.816470,Balcony,"Person_10,Person_1","Pet_1,Pet_2",2,2,21,0,Watching TV
+2025-10-27 21:55:00.816470,Bedroom,"Person_10,Person_1",,2,0,21,0,Playing with pets
+2025-10-27 21:55:05.816470,Bedroom,"Person_4,Person_3,Person_8",,3,0,21,0,Eating dinner
+2025-10-27 21:55:10.816470,Bedroom,"Person_4,Person_7,Person_10",Pet_4,3,1,21,0,Playing with pets
+2025-10-27 21:55:15.816470,Living Room,"Person_5,Person_7",,2,0,21,0,Playing with pets
+2025-10-27 21:55:20.816470,Balcony,Person_2,"Pet_3,Pet_2",1,2,21,0,Relaxing
+2025-10-27 21:55:25.816470,Bedroom,"Person_8,Person_1,Person_9","Pet_5,Pet_4",3,2,21,0,Sleeping
+2025-10-27 21:55:30.816470,Bedroom,"Person_8,Person_5,Person_2",,3,0,21,0,Watching TV
+2025-10-27 21:55:35.816470,Dining Room,"Person_5,Person_4",,2,0,21,0,Playing with pets
+2025-10-27 21:55:40.816470,Bathroom,"Person_10,Person_5","Pet_3,Pet_5",2,2,21,0,Watching TV
+2025-10-27 21:55:45.816470,Garage,"Person_1,Person_7,Person_10",Pet_5,3,1,21,0,Eating dinner
+2025-10-27 21:55:50.816470,Study Room,Person_10,Pet_1,1,1,21,0,Relaxing
+2025-10-27 21:55:55.816470,Bathroom,Person_9,,1,0,21,0,Relaxing
+2025-10-27 21:56:00.816470,Study Room,"Person_3,Person_9,Person_10",,3,0,21,0,Playing with pets
+2025-10-27 21:56:05.816470,Living Room,"Person_9,Person_6",Pet_2,2,1,21,0,Eating dinner
+2025-10-27 21:56:10.816470,Bedroom,Person_4,"Pet_1,Pet_2",1,2,21,0,Playing with pets
+2025-10-27 21:56:15.816470,Living Room,"Person_5,Person_7",Pet_1,2,1,21,0,Reading a book
+2025-10-27 21:56:20.816470,Bedroom,"Person_1,Person_8,Person_4",Pet_1,3,1,21,0,Working
+2025-10-27 21:56:25.816470,Bathroom,"Person_1,Person_9,Person_10",,3,0,21,0,Reading a book
+2025-10-27 21:56:30.816470,Bathroom,"Person_1,Person_10,Person_4","Pet_5,Pet_1",3,2,21,0,Playing with pets
+2025-10-27 21:56:35.816470,Balcony,"Person_7,Person_10,Person_5",Pet_2,3,1,21,0,Sleeping
+2025-10-27 21:56:40.816470,Dining Room,Person_10,"Pet_1,Pet_5",1,2,21,0,Sleeping
+2025-10-27 21:56:45.816470,Living Room,"Person_10,Person_3",,2,0,21,0,Playing with pets
+2025-10-27 21:56:50.816470,Study Room,Person_9,,1,0,21,0,Reading a book
+2025-10-27 21:56:55.816470,Bedroom,Person_10,"Pet_3,Pet_1",1,2,21,0,Eating dinner
+2025-10-27 21:57:00.816470,Living Room,"Person_7,Person_9","Pet_5,Pet_3",2,2,21,0,Relaxing
+2025-10-27 21:57:05.816470,Bathroom,"Person_2,Person_5",,2,0,21,0,Eating dinner
+2025-10-27 21:57:10.816470,Dining Room,"Person_4,Person_5","Pet_2,Pet_4",2,2,21,0,Playing with pets
+2025-10-27 21:57:15.816470,Bathroom,"Person_7,Person_8,Person_5","Pet_2,Pet_4",3,2,21,0,Reading a book
+2025-10-27 21:57:20.816470,Study Room,Person_8,"Pet_1,Pet_3",1,2,21,0,Playing with pets
+2025-10-27 21:57:25.816470,Balcony,"Person_4,Person_10,Person_8",,3,0,21,0,Sleeping
+2025-10-27 21:57:30.816470,Study Room,"Person_5,Person_4,Person_10","Pet_5,Pet_4",3,2,21,0,Relaxing
+2025-10-27 21:57:35.816470,Bedroom,"Person_8,Person_2,Person_10",Pet_5,3,1,21,0,Playing with pets
+2025-10-27 21:57:40.816470,Study Room,Person_8,Pet_4,1,1,21,0,Working
+2025-10-27 21:57:45.816470,Balcony,"Person_8,Person_5","Pet_5,Pet_3",2,2,21,0,Working
+2025-10-27 21:57:50.816470,Garage,"Person_8,Person_6","Pet_3,Pet_2",2,2,21,0,Watching TV
+2025-10-27 21:57:55.816470,Garage,Person_1,Pet_4,1,1,21,0,Playing with pets
+2025-10-27 21:58:00.816470,Bedroom,"Person_3,Person_7,Person_4",,3,0,21,0,Working
+2025-10-27 21:58:05.816470,Dining Room,"Person_5,Person_2",,2,0,21,0,Watching TV
+2025-10-27 21:58:10.816470,Bedroom,Person_3,Pet_1,1,1,21,0,Eating dinner
+2025-10-27 21:58:15.816470,Garage,"Person_9,Person_3","Pet_3,Pet_1",2,2,21,0,Watching TV
+2025-10-27 21:58:20.816470,Study Room,"Person_8,Person_10,Person_4","Pet_3,Pet_4",3,2,21,0,Working
+2025-10-27 21:58:25.816470,Bedroom,Person_1,,1,0,21,0,Relaxing
+2025-10-27 21:58:30.816470,Garage,Person_8,"Pet_2,Pet_1",1,2,21,0,Watching TV
+2025-10-27 21:58:35.816470,Bathroom,"Person_7,Person_9,Person_2",Pet_3,3,1,21,0,Relaxing
+2025-10-27 21:58:40.816470,Bathroom,Person_4,,1,0,21,0,Playing with pets
+2025-10-27 21:58:45.816470,Garage,"Person_3,Person_2,Person_10",,3,0,21,0,Relaxing
+2025-10-27 21:58:50.816470,Dining Room,Person_6,Pet_4,1,1,21,0,Working
+2025-10-27 21:58:55.816470,Kitchen,Person_2,"Pet_3,Pet_5",1,2,21,0,Sleeping
+2025-10-27 21:59:00.816470,Kitchen,"Person_4,Person_3",,2,0,21,0,Relaxing
+2025-10-27 21:59:05.816470,Bathroom,Person_5,"Pet_1,Pet_3",1,2,21,0,Relaxing
+2025-10-27 21:59:10.816470,Bedroom,"Person_8,Person_5",,2,0,21,0,Reading a book
+2025-10-27 21:59:15.816470,Bedroom,"Person_4,Person_2,Person_10",Pet_1,3,1,21,0,Sleeping
+2025-10-27 21:59:20.816470,Kitchen,Person_8,"Pet_5,Pet_2",1,2,21,0,Eating dinner
+2025-10-27 21:59:25.816470,Study Room,"Person_9,Person_2",Pet_3,2,1,21,0,Watching TV
+2025-10-27 21:59:30.816470,Bedroom,"Person_6,Person_4","Pet_2,Pet_5",2,2,21,0,Working
+2025-10-27 21:59:35.816470,Garage,"Person_10,Person_8",Pet_5,2,1,21,0,Eating dinner
+2025-10-27 21:59:40.816470,Kitchen,"Person_6,Person_4,Person_7",,3,0,21,0,Watching TV
+2025-10-27 21:59:45.816470,Garage,"Person_10,Person_5,Person_6",,3,0,21,0,Sleeping
+2025-10-27 21:59:50.816470,Living Room,Person_9,,1,0,21,0,Eating dinner
+2025-10-27 21:59:55.816470,Study Room,"Person_10,Person_9",Pet_3,2,1,21,0,Sleeping
+2025-10-27 22:00:00.816470,Garage,"Person_4,Person_7,Person_6",Pet_3,3,1,22,0,Watching TV
+2025-10-27 22:00:05.816470,Dining Room,"Person_3,Person_1,Person_9","Pet_4,Pet_5",3,2,22,0,Relaxing
+2025-10-27 22:00:10.816470,Study Room,Person_10,"Pet_4,Pet_1",1,2,22,0,Watching TV
+2025-10-27 22:00:15.816470,Study Room,"Person_10,Person_9",,2,0,22,0,Reading a book
+2025-10-27 22:00:20.816470,Bathroom,"Person_7,Person_10",Pet_1,2,1,22,0,Eating dinner
+2025-10-27 22:00:25.816470,Balcony,"Person_10,Person_2,Person_7",Pet_1,3,1,22,0,Relaxing
+2025-10-27 22:00:30.816470,Bathroom,"Person_4,Person_8,Person_3",Pet_4,3,1,22,0,Sleeping
+2025-10-27 22:00:35.816470,Garage,"Person_4,Person_8",Pet_3,2,1,22,0,Eating dinner
+2025-10-27 22:00:40.816470,Study Room,"Person_9,Person_1,Person_3",,3,0,22,0,Playing with pets
+2025-10-27 22:00:45.816470,Dining Room,Person_10,Pet_5,1,1,22,0,Watching TV
+2025-10-27 22:00:50.816470,Dining Room,Person_6,"Pet_4,Pet_3",1,2,22,0,Playing with pets
+2025-10-27 22:00:55.816470,Kitchen,"Person_6,Person_2,Person_8",Pet_4,3,1,22,0,Playing with pets
+2025-10-27 22:01:00.816470,Kitchen,"Person_9,Person_4",,2,0,22,0,Relaxing
+2025-10-27 22:01:05.816470,Balcony,Person_1,Pet_3,1,1,22,0,Eating dinner
+2025-10-27 22:01:10.816470,Garage,Person_5,,1,0,22,0,Relaxing
+2025-10-27 22:01:15.816470,Garage,"Person_1,Person_5,Person_2","Pet_1,Pet_3",3,2,22,0,Working
+2025-10-27 22:01:20.816470,Bedroom,Person_7,"Pet_4,Pet_5",1,2,22,0,Playing with pets
+2025-10-27 22:01:25.816470,Balcony,"Person_4,Person_9,Person_3","Pet_1,Pet_4",3,2,22,0,Sleeping
+2025-10-27 22:01:30.816470,Balcony,"Person_9,Person_2,Person_5",Pet_2,3,1,22,0,Playing with pets
+2025-10-27 22:01:35.816470,Balcony,"Person_3,Person_8","Pet_4,Pet_1",2,2,22,0,Watching TV
+2025-10-27 22:01:40.816470,Living Room,Person_5,"Pet_1,Pet_3",1,2,22,0,Playing with pets
+2025-10-27 22:01:45.816470,Garage,Person_3,Pet_4,1,1,22,0,Playing with pets
+2025-10-27 22:01:50.816470,Bathroom,Person_9,Pet_1,1,1,22,0,Working
+2025-10-27 22:01:55.816470,Dining Room,"Person_10,Person_3,Person_1",Pet_1,3,1,22,0,Eating dinner
+2025-10-27 22:02:00.816470,Bathroom,"Person_1,Person_6","Pet_2,Pet_1",2,2,22,0,Reading a book
+2025-10-27 22:02:05.816470,Garage,"Person_1,Person_5",,2,0,22,0,Watching TV
+2025-10-27 22:02:10.816470,Bathroom,"Person_7,Person_10",,2,0,22,0,Watching TV
+2025-10-27 22:02:15.816470,Bathroom,Person_2,"Pet_3,Pet_2",1,2,22,0,Eating dinner
+2025-10-27 22:02:20.816470,Garage,Person_10,,1,0,22,0,Eating dinner
+2025-10-27 22:02:25.816470,Bedroom,Person_10,Pet_1,1,1,22,0,Relaxing
+2025-10-27 22:02:30.816470,Dining Room,"Person_10,Person_6,Person_2",Pet_1,3,1,22,0,Eating dinner
+2025-10-27 22:02:35.816470,Garage,"Person_10,Person_6","Pet_4,Pet_1",2,2,22,0,Eating dinner
+2025-10-27 22:02:40.816470,Bathroom,Person_9,,1,0,22,0,Reading a book
+2025-10-27 22:02:45.816470,Dining Room,Person_6,,1,0,22,0,Sleeping
+2025-10-27 22:02:50.816470,Study Room,"Person_9,Person_3,Person_6","Pet_4,Pet_3",3,2,22,0,Working
+2025-10-27 22:02:55.816470,Balcony,"Person_3,Person_4",,2,0,22,0,Eating dinner
+2025-10-27 22:03:00.816470,Living Room,"Person_5,Person_10",,2,0,22,0,Eating dinner
+2025-10-27 22:03:05.816470,Study Room,"Person_9,Person_8,Person_5","Pet_5,Pet_3",3,2,22,0,Playing with pets
+2025-10-27 22:03:10.816470,Garage,Person_1,"Pet_2,Pet_4",1,2,22,0,Playing with pets
+2025-10-27 22:03:15.816470,Bedroom,Person_8,"Pet_3,Pet_4",1,2,22,0,Watching TV
+2025-10-27 22:03:20.816470,Bedroom,"Person_7,Person_6,Person_2",Pet_2,3,1,22,0,Watching TV
+2025-10-27 22:03:25.816470,Living Room,"Person_7,Person_10","Pet_2,Pet_1",2,2,22,0,Playing with pets
+2025-10-27 22:03:30.816470,Living Room,"Person_6,Person_8",,2,0,22,0,Playing with pets
+2025-10-27 22:03:35.816470,Living Room,"Person_6,Person_2",,2,0,22,0,Eating dinner
+2025-10-27 22:03:40.816470,Dining Room,"Person_1,Person_2","Pet_3,Pet_2",2,2,22,0,Reading a book
+2025-10-27 22:03:45.816470,Study Room,"Person_7,Person_2",Pet_4,2,1,22,0,Reading a book
+2025-10-27 22:03:50.816470,Study Room,"Person_6,Person_4,Person_3",,3,0,22,0,Working
+2025-10-27 22:03:55.816470,Study Room,"Person_8,Person_3,Person_1","Pet_2,Pet_1",3,2,22,0,Reading a book
+2025-10-27 22:04:00.816470,Living Room,Person_6,Pet_3,1,1,22,0,Sleeping
+2025-10-27 22:04:05.816470,Living Room,"Person_5,Person_10",,2,0,22,0,Playing with pets
+2025-10-27 22:04:10.816470,Study Room,"Person_7,Person_3","Pet_1,Pet_4",2,2,22,0,Eating dinner
+2025-10-27 22:04:15.816470,Bathroom,"Person_1,Person_9,Person_4","Pet_4,Pet_5",3,2,22,0,Eating dinner
+2025-10-27 22:04:20.816470,Study Room,"Person_7,Person_9",Pet_1,2,1,22,0,Relaxing
+2025-10-27 22:04:25.816470,Study Room,"Person_4,Person_3,Person_7","Pet_4,Pet_2",3,2,22,0,Reading a book
+2025-10-27 22:04:30.816470,Bathroom,"Person_4,Person_2,Person_5",,3,0,22,0,Sleeping
+2025-10-27 22:04:35.816470,Kitchen,"Person_5,Person_2",Pet_5,2,1,22,0,Working
+2025-10-27 22:04:40.816470,Kitchen,"Person_3,Person_5",Pet_4,2,1,22,0,Watching TV
+2025-10-27 22:04:45.816470,Dining Room,"Person_10,Person_9,Person_4",,3,0,22,0,Sleeping
+2025-10-27 22:04:50.816470,Balcony,"Person_10,Person_5","Pet_5,Pet_4",2,2,22,0,Sleeping
+2025-10-27 22:04:55.816470,Bathroom,Person_4,,1,0,22,0,Watching TV
+2025-10-27 22:05:00.816470,Living Room,"Person_1,Person_9",,2,0,22,0,Watching TV
+2025-10-27 22:05:05.816470,Bedroom,"Person_4,Person_6,Person_1","Pet_1,Pet_2",3,2,22,0,Eating dinner
+2025-10-27 22:05:10.816470,Bedroom,Person_6,,1,0,22,0,Relaxing
+2025-10-27 22:05:15.816470,Dining Room,Person_3,"Pet_1,Pet_4",1,2,22,0,Reading a book
+2025-10-27 22:05:20.816470,Study Room,"Person_9,Person_3,Person_2",Pet_3,3,1,22,0,Reading a book
+2025-10-27 22:05:25.816470,Living Room,Person_10,"Pet_3,Pet_2",1,2,22,0,Sleeping
+2025-10-27 22:05:30.816470,Kitchen,"Person_7,Person_1,Person_8",Pet_3,3,1,22,0,Eating dinner
+2025-10-27 22:05:35.816470,Dining Room,"Person_4,Person_5",Pet_4,2,1,22,0,Working
+2025-10-27 22:05:40.816470,Dining Room,"Person_6,Person_4,Person_8","Pet_1,Pet_2",3,2,22,0,Playing with pets
+2025-10-27 22:05:45.816470,Study Room,"Person_4,Person_2,Person_6",Pet_4,3,1,22,0,Relaxing
+2025-10-27 22:05:50.816470,Study Room,Person_8,Pet_4,1,1,22,0,Watching TV
+2025-10-27 22:05:55.816470,Living Room,"Person_8,Person_6,Person_9",,3,0,22,0,Eating dinner
+2025-10-27 22:06:00.816470,Balcony,"Person_6,Person_8,Person_1",,3,0,22,0,Relaxing
+2025-10-27 22:06:05.816470,Kitchen,"Person_3,Person_7",,2,0,22,0,Working
+2025-10-27 22:06:10.816470,Garage,"Person_4,Person_5,Person_6",Pet_5,3,1,22,0,Watching TV
+2025-10-27 22:06:15.816470,Bedroom,Person_4,Pet_2,1,1,22,0,Reading a book
+2025-10-27 22:06:20.816470,Balcony,Person_10,"Pet_1,Pet_2",1,2,22,0,Relaxing
+2025-10-27 22:06:25.816470,Living Room,"Person_7,Person_5",Pet_2,2,1,22,0,Playing with pets
+2025-10-27 22:06:30.816470,Bedroom,"Person_9,Person_2,Person_5",,3,0,22,0,Working
+2025-10-27 22:06:35.816470,Garage,Person_8,"Pet_1,Pet_3",1,2,22,0,Playing with pets
+2025-10-27 22:06:40.816470,Bathroom,"Person_3,Person_4",,2,0,22,0,Relaxing
+2025-10-27 22:06:45.816470,Bedroom,"Person_1,Person_10,Person_7","Pet_1,Pet_5",3,2,22,0,Working
+2025-10-27 22:06:50.816470,Living Room,Person_7,Pet_4,1,1,22,0,Relaxing
+2025-10-27 22:06:55.816470,Bedroom,Person_8,"Pet_3,Pet_4",1,2,22,0,Eating dinner
+2025-10-27 22:07:00.816470,Study Room,Person_3,"Pet_3,Pet_2",1,2,22,0,Relaxing
+2025-10-27 22:07:05.816470,Kitchen,"Person_2,Person_3,Person_6",,3,0,22,0,Working
+2025-10-27 22:07:10.816470,Living Room,Person_10,Pet_2,1,1,22,0,Relaxing
+2025-10-27 22:07:15.816470,Kitchen,Person_8,Pet_1,1,1,22,0,Watching TV
+2025-10-27 22:07:20.816470,Bedroom,"Person_8,Person_3","Pet_3,Pet_2",2,2,22,0,Reading a book
+2025-10-27 22:07:25.816470,Study Room,"Person_6,Person_10",,2,0,22,0,Watching TV
+2025-10-27 22:07:30.816470,Study Room,"Person_1,Person_5",,2,0,22,0,Relaxing
+2025-10-27 22:07:35.816470,Bedroom,"Person_6,Person_4",Pet_3,2,1,22,0,Relaxing
+2025-10-27 22:07:40.816470,Dining Room,Person_8,,1,0,22,0,Working
+2025-10-27 22:07:45.816470,Dining Room,"Person_9,Person_2",,2,0,22,0,Relaxing
+2025-10-27 22:07:50.816470,Living Room,"Person_3,Person_8",,2,0,22,0,Reading a book
+2025-10-27 22:07:55.816470,Garage,Person_7,"Pet_5,Pet_1",1,2,22,0,Eating dinner
+2025-10-27 22:08:00.816470,Study Room,"Person_8,Person_3",Pet_5,2,1,22,0,Reading a book
+2025-10-27 22:08:05.816470,Dining Room,"Person_5,Person_7",Pet_5,2,1,22,0,Watching TV
+2025-10-27 22:08:10.816470,Living Room,"Person_1,Person_3,Person_8",Pet_5,3,1,22,0,Playing with pets
+2025-10-27 22:08:15.816470,Living Room,"Person_4,Person_10,Person_3",Pet_2,3,1,22,0,Playing with pets
+2025-10-27 22:08:20.816470,Balcony,"Person_7,Person_6",,2,0,22,0,Reading a book
+2025-10-27 22:08:25.816470,Study Room,"Person_4,Person_6,Person_7",Pet_5,3,1,22,0,Sleeping
+2025-10-27 22:08:30.816470,Living Room,"Person_7,Person_1,Person_5","Pet_5,Pet_1",3,2,22,0,Reading a book
+2025-10-27 22:08:35.816470,Bathroom,Person_1,,1,0,22,0,Reading a book
+2025-10-27 22:08:40.816470,Garage,"Person_7,Person_8,Person_10",,3,0,22,0,Watching TV
+2025-10-27 22:08:45.816470,Bathroom,Person_1,,1,0,22,0,Sleeping
+2025-10-27 22:08:50.816470,Garage,"Person_7,Person_2",,2,0,22,0,Sleeping
+2025-10-27 22:08:55.816470,Kitchen,"Person_4,Person_7",,2,0,22,0,Relaxing
+2025-10-27 22:09:00.816470,Living Room,"Person_7,Person_2,Person_6",,3,0,22,0,Relaxing
+2025-10-27 22:09:05.816470,Garage,Person_6,"Pet_4,Pet_5",1,2,22,0,Eating dinner
+2025-10-27 22:09:10.816470,Bathroom,"Person_2,Person_3",Pet_4,2,1,22,0,Reading a book
+2025-10-27 22:09:15.816470,Garage,"Person_6,Person_7,Person_4",,3,0,22,0,Reading a book
+2025-10-27 22:09:20.816470,Bathroom,"Person_3,Person_10","Pet_5,Pet_4",2,2,22,0,Relaxing
+2025-10-27 22:09:25.816470,Balcony,"Person_5,Person_8,Person_6",Pet_4,3,1,22,0,Playing with pets
+2025-10-27 22:09:30.816470,Garage,"Person_6,Person_3",,2,0,22,0,Reading a book
+2025-10-27 22:09:35.816470,Garage,"Person_7,Person_2",Pet_4,2,1,22,0,Working
+2025-10-27 22:09:40.816470,Study Room,"Person_9,Person_8","Pet_5,Pet_2",2,2,22,0,Playing with pets
+2025-10-27 22:09:45.816470,Kitchen,"Person_7,Person_3",,2,0,22,0,Working
+2025-10-27 22:09:50.816470,Bathroom,"Person_4,Person_2",,2,0,22,0,Watching TV
+2025-10-27 22:09:55.816470,Bedroom,Person_2,,1,0,22,0,Sleeping
+2025-10-27 22:10:00.816470,Study Room,"Person_2,Person_8,Person_10",Pet_1,3,1,22,0,Playing with pets
+2025-10-27 22:10:05.816470,Dining Room,Person_6,,1,0,22,0,Relaxing
+2025-10-27 22:10:10.816470,Living Room,"Person_7,Person_6",,2,0,22,0,Watching TV
+2025-10-27 22:10:15.816470,Living Room,"Person_3,Person_8,Person_2",Pet_5,3,1,22,0,Sleeping
+2025-10-27 22:10:20.816470,Dining Room,"Person_1,Person_8","Pet_3,Pet_1",2,2,22,0,Watching TV
+2025-10-27 22:10:25.816470,Bathroom,Person_9,"Pet_1,Pet_5",1,2,22,0,Relaxing
+2025-10-27 22:10:30.816470,Dining Room,"Person_6,Person_9,Person_5",Pet_2,3,1,22,0,Relaxing
+2025-10-27 22:10:35.816470,Living Room,"Person_10,Person_2,Person_8",Pet_3,3,1,22,0,Eating dinner
+2025-10-27 22:10:40.816470,Garage,"Person_5,Person_2","Pet_1,Pet_3",2,2,22,0,Watching TV
+2025-10-27 22:10:45.816470,Kitchen,"Person_1,Person_10",,2,0,22,0,Working
+2025-10-27 22:10:50.816470,Study Room,"Person_2,Person_9,Person_10",,3,0,22,0,Reading a book
+2025-10-27 22:10:55.816470,Garage,"Person_4,Person_9,Person_1",Pet_1,3,1,22,0,Eating dinner
+2025-10-27 22:11:00.816470,Dining Room,"Person_7,Person_6,Person_10","Pet_1,Pet_4",3,2,22,0,Working
+2025-10-27 22:11:05.816470,Living Room,"Person_3,Person_4,Person_5",,3,0,22,0,Working
+2025-10-27 22:11:10.816470,Dining Room,"Person_4,Person_2",,2,0,22,0,Sleeping
+2025-10-27 22:11:15.816470,Living Room,"Person_8,Person_3,Person_10",Pet_1,3,1,22,0,Sleeping
+2025-10-27 22:11:20.816470,Bedroom,"Person_4,Person_3","Pet_1,Pet_5",2,2,22,0,Sleeping
+2025-10-27 22:11:25.816470,Living Room,"Person_1,Person_7",,2,0,22,0,Sleeping
+2025-10-27 22:11:30.816470,Study Room,"Person_10,Person_2",Pet_5,2,1,22,0,Playing with pets
+2025-10-27 22:11:35.816470,Bedroom,"Person_10,Person_2",,2,0,22,0,Working
+2025-10-27 22:11:40.816470,Kitchen,Person_8,Pet_1,1,1,22,0,Watching TV
+2025-10-27 22:11:45.816470,Study Room,"Person_1,Person_3,Person_2","Pet_1,Pet_3",3,2,22,0,Relaxing
+2025-10-27 22:11:50.816470,Living Room,"Person_9,Person_7",Pet_3,2,1,22,0,Playing with pets
+2025-10-27 22:11:55.816470,Living Room,Person_5,"Pet_3,Pet_5",1,2,22,0,Playing with pets
+2025-10-27 22:12:00.816470,Balcony,Person_8,Pet_1,1,1,22,0,Reading a book
+2025-10-27 22:12:05.816470,Balcony,"Person_7,Person_10","Pet_2,Pet_5",2,2,22,0,Eating dinner
+2025-10-27 22:12:10.816470,Kitchen,"Person_5,Person_7","Pet_3,Pet_2",2,2,22,0,Eating dinner
+2025-10-27 22:12:15.816470,Bedroom,Person_4,Pet_5,1,1,22,0,Playing with pets
+2025-10-27 22:12:20.816470,Bathroom,"Person_7,Person_4",Pet_5,2,1,22,0,Reading a book
+2025-10-27 22:12:25.816470,Living Room,"Person_1,Person_3","Pet_2,Pet_3",2,2,22,0,Relaxing
+2025-10-27 22:12:30.816470,Balcony,"Person_5,Person_7,Person_10","Pet_4,Pet_1",3,2,22,0,Watching TV
+2025-10-27 22:12:35.816470,Living Room,"Person_1,Person_8",Pet_4,2,1,22,0,Eating dinner
+2025-10-27 22:12:40.816470,Balcony,"Person_10,Person_6",Pet_4,2,1,22,0,Watching TV
+2025-10-27 22:12:45.816470,Dining Room,"Person_5,Person_4,Person_2",,3,0,22,0,Playing with pets
+2025-10-27 22:12:50.816470,Balcony,Person_5,Pet_2,1,1,22,0,Watching TV
+2025-10-27 22:12:55.816470,Dining Room,Person_10,Pet_4,1,1,22,0,Relaxing
+2025-10-27 22:13:00.816470,Living Room,"Person_7,Person_3,Person_5","Pet_2,Pet_4",3,2,22,0,Relaxing
+2025-10-27 22:13:05.816470,Bedroom,Person_9,,1,0,22,0,Working
+2025-10-27 22:13:10.816470,Bathroom,Person_10,"Pet_4,Pet_2",1,2,22,0,Reading a book
+2025-10-27 22:13:15.816470,Dining Room,Person_5,Pet_2,1,1,22,0,Reading a book
+2025-10-27 22:13:20.816470,Balcony,"Person_1,Person_10,Person_6",Pet_5,3,1,22,0,Playing with pets
+2025-10-27 22:13:25.816470,Balcony,"Person_10,Person_6,Person_2","Pet_3,Pet_4",3,2,22,0,Playing with pets
+2025-10-27 22:13:30.816470,Bedroom,Person_10,Pet_3,1,1,22,0,Relaxing
+2025-10-27 22:13:35.816470,Garage,Person_8,"Pet_5,Pet_3",1,2,22,0,Watching TV
+2025-10-27 22:13:40.816470,Study Room,Person_5,"Pet_5,Pet_4",1,2,22,0,Reading a book
+2025-10-27 22:13:45.816470,Bathroom,"Person_10,Person_1,Person_2","Pet_2,Pet_1",3,2,22,0,Playing with pets
+2025-10-27 22:13:50.816470,Bathroom,Person_2,"Pet_1,Pet_4",1,2,22,0,Sleeping
+2025-10-27 22:13:55.816470,Living Room,"Person_5,Person_4",,2,0,22,0,Relaxing
+2025-10-27 22:14:00.816470,Bathroom,"Person_8,Person_3",,2,0,22,0,Playing with pets
+2025-10-27 22:14:05.816470,Bathroom,"Person_5,Person_9,Person_8",,3,0,22,0,Eating dinner
+2025-10-27 22:14:10.816470,Bathroom,Person_2,,1,0,22,0,Reading a book
+2025-10-27 22:14:15.816470,Living Room,"Person_7,Person_6,Person_3",,3,0,22,0,Relaxing
+2025-10-27 22:14:20.816470,Kitchen,"Person_4,Person_7",Pet_4,2,1,22,0,Working
+2025-10-27 22:14:25.816470,Bathroom,"Person_1,Person_4,Person_10","Pet_4,Pet_2",3,2,22,0,Relaxing
+2025-10-27 22:14:30.816470,Dining Room,Person_8,"Pet_1,Pet_3",1,2,22,0,Relaxing
+2025-10-27 22:14:35.816470,Living Room,Person_6,Pet_1,1,1,22,0,Eating dinner
+2025-10-27 22:14:40.816470,Dining Room,Person_7,"Pet_4,Pet_3",1,2,22,0,Relaxing
+2025-10-27 22:14:45.816470,Bathroom,"Person_2,Person_9,Person_1",Pet_1,3,1,22,0,Playing with pets
+2025-10-27 22:14:50.816470,Bathroom,"Person_1,Person_5",,2,0,22,0,Relaxing
+2025-10-27 22:14:55.816470,Study Room,"Person_10,Person_4,Person_1","Pet_5,Pet_3",3,2,22,0,Reading a book
+2025-10-27 22:15:00.816470,Kitchen,"Person_5,Person_4,Person_2",Pet_4,3,1,22,0,Sleeping
+2025-10-27 22:15:05.816470,Bedroom,Person_3,"Pet_3,Pet_2",1,2,22,0,Working
+2025-10-27 22:15:10.816470,Balcony,Person_8,"Pet_2,Pet_5",1,2,22,0,Eating dinner
+2025-10-27 22:15:15.816470,Study Room,"Person_3,Person_10,Person_1",,3,0,22,0,Playing with pets
+2025-10-27 22:15:20.816470,Dining Room,Person_9,"Pet_4,Pet_2",1,2,22,0,Eating dinner
+2025-10-27 22:15:25.816470,Kitchen,"Person_2,Person_3,Person_4","Pet_4,Pet_1",3,2,22,0,Working
+2025-10-27 22:15:30.816470,Kitchen,Person_2,"Pet_5,Pet_4",1,2,22,0,Eating dinner
+2025-10-27 22:15:35.816470,Dining Room,Person_5,,1,0,22,0,Reading a book
+2025-10-27 22:15:40.816470,Kitchen,Person_3,"Pet_3,Pet_5",1,2,22,0,Watching TV
+2025-10-27 22:15:45.816470,Balcony,Person_10,,1,0,22,0,Relaxing
+2025-10-27 22:15:50.816470,Garage,"Person_10,Person_2,Person_5",Pet_1,3,1,22,0,Sleeping
+2025-10-27 22:15:55.816470,Study Room,"Person_6,Person_1,Person_4","Pet_5,Pet_4",3,2,22,0,Playing with pets
+2025-10-27 22:16:00.816470,Kitchen,Person_8,"Pet_2,Pet_3",1,2,22,0,Working
+2025-10-27 22:16:05.816470,Bedroom,"Person_2,Person_5","Pet_5,Pet_4",2,2,22,0,Reading a book
+2025-10-27 22:16:10.816470,Garage,"Person_10,Person_5,Person_4","Pet_5,Pet_2",3,2,22,0,Eating dinner
+2025-10-27 22:16:15.816470,Bathroom,"Person_5,Person_9","Pet_5,Pet_2",2,2,22,0,Eating dinner
+2025-10-27 22:16:20.816470,Dining Room,"Person_10,Person_6",,2,0,22,0,Sleeping
+2025-10-27 22:16:25.816470,Garage,Person_4,,1,0,22,0,Reading a book
+2025-10-27 22:16:30.816470,Balcony,Person_2,"Pet_5,Pet_1",1,2,22,0,Reading a book
+2025-10-27 22:16:35.816470,Balcony,Person_6,,1,0,22,0,Playing with pets
+2025-10-27 22:16:40.816470,Balcony,"Person_8,Person_4,Person_10",,3,0,22,0,Reading a book
+2025-10-27 22:16:45.816470,Dining Room,"Person_2,Person_10",Pet_5,2,1,22,0,Relaxing
+2025-10-27 22:16:50.816470,Bedroom,Person_8,Pet_1,1,1,22,0,Watching TV
+2025-10-27 22:16:55.816470,Living Room,Person_9,Pet_1,1,1,22,0,Playing with pets
+2025-10-27 22:17:00.816470,Bedroom,"Person_2,Person_9",,2,0,22,0,Reading a book
+2025-10-27 22:17:05.816470,Kitchen,"Person_3,Person_9,Person_10","Pet_1,Pet_4",3,2,22,0,Working
+2025-10-27 22:17:10.816470,Bedroom,"Person_1,Person_5",Pet_2,2,1,22,0,Sleeping
+2025-10-27 22:17:15.816470,Living Room,Person_1,Pet_5,1,1,22,0,Working
+2025-10-27 22:17:20.816470,Balcony,Person_8,,1,0,22,0,Working
+2025-10-27 22:17:25.816470,Dining Room,"Person_9,Person_1,Person_8",Pet_2,3,1,22,0,Reading a book
+2025-10-27 22:17:30.816470,Garage,"Person_6,Person_4,Person_5",,3,0,22,0,Eating dinner
+2025-10-27 22:17:35.816470,Bathroom,"Person_2,Person_9",Pet_4,2,1,22,0,Working
+2025-10-27 22:17:40.816470,Balcony,"Person_7,Person_9","Pet_1,Pet_4",2,2,22,0,Watching TV
+2025-10-27 22:17:45.816470,Garage,"Person_8,Person_1",,2,0,22,0,Watching TV
+2025-10-27 22:17:50.816470,Bathroom,"Person_5,Person_8,Person_9","Pet_3,Pet_2",3,2,22,0,Eating dinner
+2025-10-27 22:17:55.816470,Bathroom,"Person_6,Person_3",,2,0,22,0,Playing with pets
+2025-10-27 22:18:00.816470,Dining Room,"Person_1,Person_3",,2,0,22,0,Sleeping
+2025-10-27 22:18:05.816470,Study Room,"Person_7,Person_8",Pet_2,2,1,22,0,Working
+2025-10-27 22:18:10.816470,Kitchen,"Person_8,Person_1,Person_2","Pet_5,Pet_4",3,2,22,0,Working
+2025-10-27 22:18:15.816470,Bathroom,"Person_5,Person_10",,2,0,22,0,Watching TV
+2025-10-27 22:18:20.816470,Bedroom,Person_1,Pet_2,1,1,22,0,Playing with pets
+2025-10-27 22:18:25.816470,Living Room,"Person_9,Person_2",Pet_4,2,1,22,0,Relaxing
+2025-10-27 22:18:30.816470,Balcony,"Person_6,Person_4","Pet_1,Pet_3",2,2,22,0,Sleeping
+2025-10-27 22:18:35.816470,Bedroom,Person_1,,1,0,22,0,Playing with pets
+2025-10-27 22:18:40.816470,Balcony,"Person_10,Person_3,Person_2",Pet_4,3,1,22,0,Eating dinner
+2025-10-27 22:18:45.816470,Living Room,"Person_6,Person_1,Person_4","Pet_5,Pet_1",3,2,22,0,Sleeping
+2025-10-27 22:18:50.816470,Bedroom,"Person_2,Person_9",,2,0,22,0,Watching TV
+2025-10-27 22:18:55.816470,Balcony,"Person_2,Person_3,Person_5",Pet_2,3,1,22,0,Sleeping
+2025-10-27 22:19:00.816470,Kitchen,"Person_7,Person_5,Person_10","Pet_3,Pet_5",3,2,22,0,Relaxing
+2025-10-27 22:19:05.816470,Living Room,Person_2,Pet_3,1,1,22,0,Reading a book
+2025-10-27 22:19:10.816470,Garage,Person_1,,1,0,22,0,Relaxing
+2025-10-27 22:19:15.816470,Living Room,Person_2,,1,0,22,0,Watching TV
+2025-10-27 22:19:20.816470,Study Room,Person_8,"Pet_2,Pet_4",1,2,22,0,Working
+2025-10-27 22:19:25.816470,Dining Room,"Person_6,Person_7","Pet_5,Pet_4",2,2,22,0,Working
+2025-10-27 22:19:30.816470,Bedroom,"Person_3,Person_1,Person_10",,3,0,22,0,Playing with pets
+2025-10-27 22:19:35.816470,Bathroom,"Person_9,Person_8,Person_10",Pet_3,3,1,22,0,Eating dinner
+2025-10-27 22:19:40.816470,Bedroom,"Person_2,Person_8,Person_4","Pet_3,Pet_4",3,2,22,0,Eating dinner
+2025-10-27 22:19:45.816470,Garage,"Person_1,Person_9,Person_2",,3,0,22,0,Working
+2025-10-27 22:19:50.816470,Study Room,Person_6,,1,0,22,0,Watching TV
+2025-10-27 22:19:55.816470,Living Room,Person_4,Pet_5,1,1,22,0,Relaxing
+2025-10-27 22:20:00.816470,Garage,Person_2,"Pet_4,Pet_1",1,2,22,0,Watching TV
+2025-10-27 22:20:05.816470,Bathroom,Person_7,Pet_2,1,1,22,0,Playing with pets
+2025-10-27 22:20:10.816470,Study Room,"Person_3,Person_5",Pet_4,2,1,22,0,Reading a book
+2025-10-27 22:20:15.816470,Study Room,Person_8,,1,0,22,0,Relaxing
+2025-10-27 22:20:20.816470,Bedroom,"Person_4,Person_5","Pet_3,Pet_4",2,2,22,0,Sleeping
+2025-10-27 22:20:25.816470,Garage,"Person_9,Person_8,Person_6",,3,0,22,0,Playing with pets
+2025-10-27 22:20:30.816470,Study Room,"Person_3,Person_6,Person_2",,3,0,22,0,Eating dinner
+2025-10-27 22:20:35.816470,Balcony,Person_4,Pet_4,1,1,22,0,Reading a book
+2025-10-27 22:20:40.816470,Kitchen,"Person_1,Person_6",Pet_4,2,1,22,0,Playing with pets
+2025-10-27 22:20:45.816470,Bathroom,"Person_8,Person_5,Person_9",,3,0,22,0,Eating dinner
+2025-10-27 22:20:50.816470,Bathroom,"Person_8,Person_7,Person_1","Pet_5,Pet_4",3,2,22,0,Reading a book
+2025-10-27 22:20:55.816470,Dining Room,Person_4,"Pet_4,Pet_2",1,2,22,0,Playing with pets
+2025-10-27 22:21:00.816470,Dining Room,Person_1,Pet_5,1,1,22,0,Playing with pets
+2025-10-27 22:21:05.816470,Dining Room,"Person_1,Person_2",Pet_4,2,1,22,0,Sleeping
+2025-10-27 22:21:10.816470,Dining Room,Person_3,Pet_3,1,1,22,0,Watching TV
+2025-10-27 22:21:15.816470,Bathroom,"Person_4,Person_3,Person_10",,3,0,22,0,Working
+2025-10-27 22:21:20.816470,Study Room,"Person_5,Person_10,Person_7",Pet_2,3,1,22,0,Playing with pets
+2025-10-27 22:21:25.816470,Bathroom,Person_8,Pet_3,1,1,22,0,Reading a book
+2025-10-27 22:21:30.816470,Study Room,"Person_5,Person_4,Person_8","Pet_3,Pet_5",3,2,22,0,Reading a book
+2025-10-27 22:21:35.816470,Bathroom,"Person_6,Person_9,Person_2",,3,0,22,0,Eating dinner
+2025-10-27 22:21:40.816470,Bedroom,"Person_1,Person_6,Person_4","Pet_4,Pet_3",3,2,22,0,Sleeping
+2025-10-27 22:21:45.816470,Bedroom,Person_6,,1,0,22,0,Working
+2025-10-27 22:21:50.816470,Living Room,"Person_4,Person_9,Person_6",,3,0,22,0,Sleeping
+2025-10-27 22:21:55.816470,Kitchen,"Person_1,Person_9",Pet_3,2,1,22,0,Relaxing
+2025-10-27 22:22:00.816470,Garage,"Person_9,Person_2",Pet_5,2,1,22,0,Eating dinner
+2025-10-27 22:22:05.816470,Balcony,Person_1,"Pet_3,Pet_1",1,2,22,0,Sleeping
+2025-10-27 22:22:10.816470,Kitchen,"Person_7,Person_4","Pet_5,Pet_1",2,2,22,0,Reading a book
+2025-10-27 22:22:15.816470,Dining Room,Person_3,Pet_4,1,1,22,0,Relaxing
+2025-10-27 22:22:20.816470,Garage,Person_10,,1,0,22,0,Reading a book
+2025-10-27 22:22:25.816470,Balcony,Person_6,Pet_3,1,1,22,0,Relaxing
+2025-10-27 22:22:30.816470,Bathroom,Person_9,Pet_5,1,1,22,0,Working
+2025-10-27 22:22:35.816470,Living Room,Person_4,"Pet_2,Pet_4",1,2,22,0,Playing with pets
+2025-10-27 22:22:40.816470,Living Room,"Person_4,Person_3,Person_9",Pet_1,3,1,22,0,Playing with pets
+2025-10-27 22:22:45.816470,Living Room,"Person_6,Person_1,Person_4",Pet_5,3,1,22,0,Working
+2025-10-27 22:22:50.816470,Study Room,"Person_8,Person_4","Pet_2,Pet_5",2,2,22,0,Reading a book
+2025-10-27 22:22:55.816470,Bedroom,"Person_5,Person_9,Person_7",,3,0,22,0,Eating dinner
+2025-10-27 22:23:00.816470,Kitchen,Person_10,,1,0,22,0,Relaxing
+2025-10-27 22:23:05.816470,Garage,"Person_7,Person_9,Person_10","Pet_2,Pet_4",3,2,22,0,Reading a book
+2025-10-27 22:23:10.816470,Kitchen,"Person_8,Person_5,Person_1",,3,0,22,0,Playing with pets
+2025-10-27 22:23:15.816470,Bedroom,"Person_10,Person_9,Person_5",Pet_2,3,1,22,0,Working
+2025-10-27 22:23:20.816470,Bathroom,"Person_8,Person_3,Person_4",Pet_1,3,1,22,0,Watching TV
+2025-10-27 22:23:25.816470,Bathroom,"Person_1,Person_7",Pet_2,2,1,22,0,Watching TV
+2025-10-27 22:23:30.816470,Balcony,"Person_6,Person_2,Person_4",,3,0,22,0,Relaxing
+2025-10-27 22:23:35.816470,Balcony,Person_7,"Pet_1,Pet_2",1,2,22,0,Reading a book
+2025-10-27 22:23:40.816470,Dining Room,"Person_9,Person_7,Person_2",,3,0,22,0,Relaxing
+2025-10-27 22:23:45.816470,Bedroom,Person_1,"Pet_2,Pet_3",1,2,22,0,Watching TV
+2025-10-27 22:23:50.816470,Study Room,Person_2,,1,0,22,0,Playing with pets
+2025-10-27 22:23:55.816470,Bathroom,Person_7,"Pet_2,Pet_1",1,2,22,0,Reading a book
+2025-10-27 22:24:00.816470,Bathroom,Person_5,Pet_2,1,1,22,0,Relaxing
+2025-10-27 22:24:05.816470,Living Room,Person_7,"Pet_5,Pet_2",1,2,22,0,Eating dinner
+2025-10-27 22:24:10.816470,Dining Room,"Person_7,Person_3,Person_5","Pet_5,Pet_2",3,2,22,0,Reading a book
+2025-10-27 22:24:15.816470,Dining Room,Person_2,Pet_4,1,1,22,0,Playing with pets
+2025-10-27 22:24:20.816470,Balcony,"Person_10,Person_1",,2,0,22,0,Relaxing
+2025-10-27 22:24:25.816470,Bedroom,"Person_3,Person_5",Pet_5,2,1,22,0,Sleeping
+2025-10-27 22:24:30.816470,Bathroom,"Person_4,Person_10,Person_9","Pet_2,Pet_5",3,2,22,0,Working
+2025-10-27 22:24:35.816470,Dining Room,Person_10,"Pet_4,Pet_5",1,2,22,0,Reading a book
+2025-10-27 22:24:40.816470,Kitchen,"Person_8,Person_7",Pet_3,2,1,22,0,Reading a book
+2025-10-27 22:24:45.816470,Study Room,"Person_10,Person_6",Pet_1,2,1,22,0,Eating dinner
+2025-10-27 22:24:50.816470,Living Room,Person_5,Pet_3,1,1,22,0,Reading a book
+2025-10-27 22:24:55.816470,Balcony,"Person_3,Person_10",,2,0,22,0,Watching TV
+2025-10-27 22:25:00.816470,Garage,"Person_4,Person_8,Person_9",Pet_4,3,1,22,0,Playing with pets
+2025-10-27 22:25:05.816470,Balcony,Person_9,Pet_2,1,1,22,0,Relaxing
+2025-10-27 22:25:10.816470,Dining Room,"Person_9,Person_2","Pet_1,Pet_5",2,2,22,0,Watching TV
+2025-10-27 22:25:15.816470,Kitchen,"Person_3,Person_1,Person_4",Pet_4,3,1,22,0,Sleeping
+2025-10-27 22:25:20.816470,Balcony,Person_9,Pet_3,1,1,22,0,Sleeping
+2025-10-27 22:25:25.816470,Garage,"Person_3,Person_6,Person_1",,3,0,22,0,Reading a book
+2025-10-27 22:25:30.816470,Bathroom,Person_9,"Pet_5,Pet_3",1,2,22,0,Relaxing
+2025-10-27 22:25:35.816470,Garage,Person_1,,1,0,22,0,Watching TV
+2025-10-27 22:25:40.816470,Dining Room,"Person_8,Person_10,Person_2",,3,0,22,0,Sleeping
+2025-10-27 22:25:45.816470,Bathroom,"Person_5,Person_1,Person_4","Pet_4,Pet_2",3,2,22,0,Reading a book
+2025-10-27 22:25:50.816470,Study Room,Person_5,"Pet_3,Pet_2",1,2,22,0,Relaxing
+2025-10-27 22:25:55.816470,Garage,Person_2,Pet_5,1,1,22,0,Reading a book
+2025-10-27 22:26:00.816470,Living Room,"Person_7,Person_4,Person_6",Pet_5,3,1,22,0,Sleeping
+2025-10-27 22:26:05.816470,Dining Room,Person_10,Pet_5,1,1,22,0,Sleeping
+2025-10-27 22:26:10.816470,Living Room,"Person_5,Person_10",,2,0,22,0,Sleeping
+2025-10-27 22:26:15.816470,Dining Room,"Person_6,Person_3,Person_8",Pet_1,3,1,22,0,Eating dinner
+2025-10-27 22:26:20.816470,Living Room,Person_5,"Pet_1,Pet_2",1,2,22,0,Working
+2025-10-27 22:26:25.816470,Balcony,"Person_5,Person_3,Person_4","Pet_3,Pet_4",3,2,22,0,Working
+2025-10-27 22:26:30.816470,Bathroom,"Person_1,Person_8,Person_3","Pet_3,Pet_2",3,2,22,0,Relaxing
+2025-10-27 22:26:35.816470,Kitchen,Person_5,Pet_1,1,1,22,0,Relaxing
+2025-10-27 22:26:40.816470,Study Room,"Person_2,Person_4,Person_7","Pet_1,Pet_4",3,2,22,0,Playing with pets
+2025-10-27 22:26:45.816470,Garage,"Person_10,Person_3,Person_4","Pet_4,Pet_5",3,2,22,0,Reading a book
+2025-10-27 22:26:50.816470,Bedroom,"Person_3,Person_10","Pet_5,Pet_4",2,2,22,0,Reading a book
+2025-10-27 22:26:55.816470,Kitchen,"Person_3,Person_10",,2,0,22,0,Eating dinner
+2025-10-27 22:27:00.816470,Bathroom,"Person_7,Person_9,Person_6","Pet_2,Pet_4",3,2,22,0,Playing with pets
+2025-10-27 22:27:05.816470,Kitchen,"Person_8,Person_6,Person_9",Pet_2,3,1,22,0,Sleeping
+2025-10-27 22:27:10.816470,Dining Room,Person_5,,1,0,22,0,Working
+2025-10-27 22:27:15.816470,Kitchen,"Person_6,Person_9,Person_10","Pet_2,Pet_1",3,2,22,0,Watching TV
+2025-10-27 22:27:20.816470,Study Room,"Person_5,Person_6,Person_3",Pet_2,3,1,22,0,Sleeping
+2025-10-27 22:27:25.816470,Garage,Person_6,"Pet_3,Pet_5",1,2,22,0,Eating dinner
+2025-10-27 22:27:30.816470,Study Room,"Person_5,Person_2","Pet_5,Pet_2",2,2,22,0,Working
+2025-10-27 22:27:35.816470,Study Room,"Person_8,Person_1,Person_9","Pet_3,Pet_4",3,2,22,0,Watching TV
+2025-10-27 22:27:40.816470,Bedroom,Person_8,Pet_1,1,1,22,0,Sleeping
+2025-10-27 22:27:45.816470,Bedroom,"Person_8,Person_1","Pet_1,Pet_3",2,2,22,0,Working
+2025-10-27 22:27:50.816470,Living Room,Person_2,Pet_5,1,1,22,0,Relaxing
+2025-10-27 22:27:55.816470,Garage,Person_5,"Pet_5,Pet_3",1,2,22,0,Relaxing
+2025-10-27 22:28:00.816470,Bedroom,"Person_10,Person_7",,2,0,22,0,Working
+2025-10-27 22:28:05.816470,Balcony,"Person_10,Person_2","Pet_3,Pet_2",2,2,22,0,Reading a book
+2025-10-27 22:28:10.816470,Balcony,Person_8,,1,0,22,0,Sleeping
+2025-10-27 22:28:15.816470,Kitchen,Person_7,Pet_4,1,1,22,0,Sleeping
+2025-10-27 22:28:20.816470,Bathroom,Person_4,Pet_1,1,1,22,0,Eating dinner
+2025-10-27 22:28:25.816470,Living Room,"Person_10,Person_1",,2,0,22,0,Eating dinner
+2025-10-27 22:28:30.816470,Study Room,"Person_5,Person_10,Person_1",Pet_1,3,1,22,0,Working
+2025-10-27 22:28:35.816470,Bathroom,"Person_4,Person_9,Person_2",Pet_1,3,1,22,0,Working
+2025-10-27 22:28:40.816470,Bedroom,Person_3,,1,0,22,0,Watching TV
+2025-10-27 22:28:45.816470,Bedroom,"Person_5,Person_7,Person_9","Pet_3,Pet_1",3,2,22,0,Sleeping
+2025-10-27 22:28:50.816470,Bathroom,Person_6,"Pet_2,Pet_3",1,2,22,0,Reading a book
+2025-10-27 22:28:55.816470,Bathroom,"Person_7,Person_5",,2,0,22,0,Reading a book
+2025-10-27 22:29:00.816470,Garage,Person_4,Pet_5,1,1,22,0,Watching TV
+2025-10-27 22:29:05.816470,Dining Room,Person_3,,1,0,22,0,Sleeping
+2025-10-27 22:29:10.816470,Bathroom,"Person_6,Person_8",Pet_3,2,1,22,0,Playing with pets
+2025-10-27 22:29:15.816470,Study Room,"Person_5,Person_7","Pet_4,Pet_5",2,2,22,0,Watching TV
+2025-10-27 22:29:20.816470,Bathroom,"Person_9,Person_4",,2,0,22,0,Playing with pets
+2025-10-27 22:29:25.816470,Balcony,"Person_9,Person_2",Pet_2,2,1,22,0,Eating dinner
+2025-10-27 22:29:30.816470,Living Room,"Person_7,Person_10,Person_4",Pet_3,3,1,22,0,Reading a book
+2025-10-27 22:29:35.816470,Living Room,Person_1,Pet_5,1,1,22,0,Sleeping
+2025-10-27 22:29:40.816470,Kitchen,Person_8,"Pet_2,Pet_5",1,2,22,0,Watching TV
+2025-10-27 22:29:45.816470,Study Room,"Person_7,Person_9,Person_4","Pet_1,Pet_5",3,2,22,0,Reading a book
+2025-10-27 22:29:50.816470,Garage,"Person_1,Person_9","Pet_5,Pet_1",2,2,22,0,Reading a book
+2025-10-27 22:29:55.816470,Kitchen,"Person_7,Person_3","Pet_1,Pet_3",2,2,22,0,Sleeping
+2025-10-27 22:30:00.816470,Balcony,"Person_6,Person_1",,2,0,22,0,Relaxing
+2025-10-27 22:30:05.816470,Study Room,"Person_2,Person_10,Person_3","Pet_1,Pet_3",3,2,22,0,Working
+2025-10-27 22:30:10.816470,Living Room,Person_2,Pet_1,1,1,22,0,Playing with pets
+2025-10-27 22:30:15.816470,Living Room,"Person_1,Person_9",,2,0,22,0,Watching TV
+2025-10-27 22:30:20.816470,Living Room,"Person_4,Person_9,Person_2",,3,0,22,0,Watching TV
+2025-10-27 22:30:25.816470,Bedroom,"Person_2,Person_5","Pet_5,Pet_3",2,2,22,0,Sleeping
+2025-10-27 22:30:30.816470,Study Room,Person_4,Pet_4,1,1,22,0,Watching TV
+2025-10-27 22:30:35.816470,Bedroom,Person_1,"Pet_3,Pet_1",1,2,22,0,Reading a book
+2025-10-27 22:30:40.816470,Dining Room,Person_5,"Pet_1,Pet_4",1,2,22,0,Relaxing
+2025-10-27 22:30:45.816470,Kitchen,"Person_6,Person_9,Person_10","Pet_3,Pet_4",3,2,22,0,Sleeping
+2025-10-27 22:30:50.816470,Garage,Person_4,"Pet_1,Pet_3",1,2,22,0,Playing with pets
+2025-10-27 22:30:55.816470,Study Room,"Person_4,Person_2,Person_6",Pet_1,3,1,22,0,Relaxing
+2025-10-27 22:31:00.816470,Study Room,Person_10,Pet_5,1,1,22,0,Working
+2025-10-27 22:31:05.816470,Study Room,"Person_7,Person_2,Person_6",Pet_3,3,1,22,0,Relaxing
+2025-10-27 22:31:10.816470,Living Room,Person_2,Pet_1,1,1,22,0,Working
+2025-10-27 22:31:15.816470,Bedroom,"Person_1,Person_6",Pet_1,2,1,22,0,Relaxing
+2025-10-27 22:31:20.816470,Garage,Person_6,"Pet_3,Pet_2",1,2,22,0,Relaxing
+2025-10-27 22:31:25.816470,Dining Room,Person_2,,1,0,22,0,Watching TV
+2025-10-27 22:31:30.816470,Garage,Person_6,,1,0,22,0,Sleeping
+2025-10-27 22:31:35.816470,Kitchen,"Person_7,Person_4",,2,0,22,0,Playing with pets
+2025-10-27 22:31:40.816470,Garage,"Person_10,Person_2",Pet_3,2,1,22,0,Reading a book
+2025-10-27 22:31:45.816470,Living Room,"Person_2,Person_7,Person_5",,3,0,22,0,Working
+2025-10-27 22:31:50.816470,Bathroom,Person_4,"Pet_5,Pet_2",1,2,22,0,Playing with pets
+2025-10-27 22:31:55.816470,Bedroom,"Person_6,Person_5",,2,0,22,0,Sleeping
+2025-10-27 22:32:00.816470,Garage,"Person_10,Person_4",,2,0,22,0,Relaxing
+2025-10-27 22:32:05.816470,Kitchen,"Person_4,Person_6,Person_8","Pet_1,Pet_2",3,2,22,0,Eating dinner
+2025-10-27 22:32:10.816470,Balcony,"Person_9,Person_4,Person_3",Pet_3,3,1,22,0,Playing with pets
+2025-10-27 22:32:15.816470,Living Room,"Person_1,Person_3,Person_4","Pet_1,Pet_2",3,2,22,0,Sleeping
+2025-10-27 22:32:20.816470,Dining Room,Person_5,Pet_3,1,1,22,0,Reading a book
+2025-10-27 22:32:25.816470,Dining Room,Person_7,Pet_4,1,1,22,0,Eating dinner
+2025-10-27 22:32:30.816470,Dining Room,Person_5,"Pet_5,Pet_4",1,2,22,0,Watching TV
+2025-10-27 22:32:35.816470,Bathroom,"Person_4,Person_2,Person_7",Pet_5,3,1,22,0,Sleeping
+2025-10-27 22:32:40.816470,Study Room,"Person_10,Person_3","Pet_4,Pet_5",2,2,22,0,Reading a book
+2025-10-27 22:32:45.816470,Dining Room,Person_7,Pet_1,1,1,22,0,Working
+2025-10-27 22:32:50.816470,Living Room,"Person_5,Person_2,Person_1","Pet_5,Pet_1",3,2,22,0,Eating dinner
+2025-10-27 22:32:55.816470,Bathroom,Person_2,,1,0,22,0,Sleeping
+2025-10-27 22:33:00.816470,Garage,"Person_2,Person_8,Person_6","Pet_5,Pet_1",3,2,22,0,Relaxing
+2025-10-27 22:33:05.816470,Bathroom,"Person_8,Person_9","Pet_5,Pet_1",2,2,22,0,Working
+2025-10-27 22:33:10.816470,Garage,"Person_2,Person_3,Person_6",Pet_5,3,1,22,0,Relaxing
+2025-10-27 22:33:15.816470,Kitchen,"Person_2,Person_6,Person_9","Pet_5,Pet_2",3,2,22,0,Watching TV
+2025-10-27 22:33:20.816470,Garage,"Person_5,Person_1","Pet_5,Pet_2",2,2,22,0,Reading a book
+2025-10-27 22:33:25.816470,Dining Room,"Person_3,Person_9,Person_2",,3,0,22,0,Working
+2025-10-27 22:33:30.816470,Living Room,Person_5,,1,0,22,0,Relaxing
+2025-10-27 22:33:35.816470,Garage,"Person_8,Person_4,Person_1","Pet_4,Pet_1",3,2,22,0,Reading a book
+2025-10-27 22:33:40.816470,Dining Room,"Person_4,Person_6",,2,0,22,0,Working
+2025-10-27 22:33:45.816470,Living Room,Person_9,Pet_5,1,1,22,0,Sleeping
+2025-10-27 22:33:50.816470,Living Room,Person_2,,1,0,22,0,Relaxing
+2025-10-27 22:33:55.816470,Living Room,"Person_2,Person_8,Person_5","Pet_4,Pet_5",3,2,22,0,Sleeping
+2025-10-27 22:34:00.816470,Bedroom,"Person_7,Person_6,Person_8","Pet_3,Pet_4",3,2,22,0,Working
+2025-10-27 22:34:05.816470,Dining Room,"Person_4,Person_1,Person_10","Pet_1,Pet_2",3,2,22,0,Sleeping
+2025-10-27 22:34:10.816470,Dining Room,"Person_6,Person_1,Person_9",,3,0,22,0,Watching TV
+2025-10-27 22:34:15.816470,Dining Room,Person_8,,1,0,22,0,Sleeping
+2025-10-27 22:34:20.816470,Dining Room,Person_7,,1,0,22,0,Working
+2025-10-27 22:34:25.816470,Garage,"Person_1,Person_6","Pet_1,Pet_3",2,2,22,0,Watching TV
+2025-10-27 22:34:30.816470,Garage,"Person_3,Person_10",Pet_4,2,1,22,0,Playing with pets
+2025-10-27 22:34:35.816470,Garage,"Person_2,Person_7,Person_1","Pet_3,Pet_4",3,2,22,0,Eating dinner
+2025-10-27 22:34:40.816470,Garage,"Person_8,Person_4,Person_3",,3,0,22,0,Relaxing
+2025-10-27 22:34:45.816470,Study Room,"Person_7,Person_6,Person_9",Pet_1,3,1,22,0,Eating dinner
+2025-10-27 22:34:50.816470,Living Room,Person_5,Pet_3,1,1,22,0,Working
+2025-10-27 22:34:55.816470,Garage,"Person_10,Person_9",,2,0,22,0,Eating dinner
+2025-10-27 22:35:00.816470,Bathroom,"Person_4,Person_5",Pet_5,2,1,22,0,Relaxing
+2025-10-27 22:35:05.816470,Dining Room,Person_1,"Pet_4,Pet_1",1,2,22,0,Relaxing
+2025-10-27 22:35:10.816470,Dining Room,"Person_3,Person_2,Person_6","Pet_3,Pet_5",3,2,22,0,Reading a book
+2025-10-27 22:35:15.816470,Living Room,"Person_5,Person_3,Person_10","Pet_5,Pet_1",3,2,22,0,Working
+2025-10-27 22:35:20.816470,Dining Room,Person_3,Pet_2,1,1,22,0,Working
+2025-10-27 22:35:25.816470,Dining Room,"Person_5,Person_8,Person_4",,3,0,22,0,Watching TV
+2025-10-27 22:35:30.816470,Kitchen,"Person_10,Person_6",,2,0,22,0,Playing with pets
+2025-10-27 22:35:35.816470,Dining Room,"Person_2,Person_5,Person_9",,3,0,22,0,Relaxing
+2025-10-27 22:35:40.816470,Dining Room,"Person_4,Person_5,Person_3","Pet_4,Pet_1",3,2,22,0,Playing with pets
+2025-10-27 22:35:45.816470,Bedroom,"Person_3,Person_2",,2,0,22,0,Watching TV
+2025-10-27 22:35:50.816470,Living Room,"Person_3,Person_6,Person_4","Pet_4,Pet_3",3,2,22,0,Reading a book
+2025-10-27 22:35:55.816470,Bedroom,Person_7,,1,0,22,0,Eating dinner
+2025-10-27 22:36:00.816470,Bathroom,Person_7,"Pet_1,Pet_5",1,2,22,0,Reading a book
+2025-10-27 22:36:05.816470,Bathroom,"Person_7,Person_5,Person_4",Pet_4,3,1,22,0,Sleeping
+2025-10-27 22:36:10.816470,Living Room,Person_6,,1,0,22,0,Watching TV
+2025-10-27 22:36:15.816470,Living Room,"Person_10,Person_7,Person_9",Pet_1,3,1,22,0,Working
+2025-10-27 22:36:20.816470,Kitchen,Person_8,,1,0,22,0,Reading a book
+2025-10-27 22:36:25.816470,Garage,Person_3,,1,0,22,0,Sleeping
+2025-10-27 22:36:30.816470,Bathroom,Person_4,"Pet_2,Pet_3",1,2,22,0,Relaxing
+2025-10-27 22:36:35.816470,Bathroom,"Person_8,Person_3",,2,0,22,0,Eating dinner
+2025-10-27 22:36:40.816470,Dining Room,Person_7,Pet_2,1,1,22,0,Working
+2025-10-27 22:36:45.816470,Garage,"Person_9,Person_8",,2,0,22,0,Reading a book
+2025-10-27 22:36:50.816470,Balcony,"Person_8,Person_5",Pet_5,2,1,22,0,Watching TV
+2025-10-27 22:36:55.816470,Dining Room,Person_10,,1,0,22,0,Watching TV
+2025-10-27 22:37:00.816470,Bedroom,"Person_4,Person_9",Pet_2,2,1,22,0,Reading a book
+2025-10-27 22:37:05.816470,Dining Room,Person_2,Pet_5,1,1,22,0,Watching TV
+2025-10-27 22:37:10.816470,Dining Room,Person_5,Pet_5,1,1,22,0,Reading a book
+2025-10-27 22:37:15.816470,Balcony,Person_10,,1,0,22,0,Eating dinner
+2025-10-27 22:37:20.816470,Balcony,"Person_2,Person_8,Person_4",,3,0,22,0,Sleeping
+2025-10-27 22:37:25.816470,Garage,"Person_7,Person_2",Pet_2,2,1,22,0,Working
+2025-10-27 22:37:30.816470,Bedroom,"Person_10,Person_4,Person_1",Pet_1,3,1,22,0,Working
+2025-10-27 22:37:35.816470,Garage,"Person_5,Person_7",,2,0,22,0,Watching TV
+2025-10-27 22:37:40.816470,Living Room,"Person_9,Person_2",,2,0,22,0,Playing with pets
+2025-10-27 22:37:45.816470,Bedroom,"Person_10,Person_4,Person_1",Pet_1,3,1,22,0,Sleeping
+2025-10-27 22:37:50.816470,Living Room,Person_2,,1,0,22,0,Eating dinner
+2025-10-27 22:37:55.816470,Dining Room,"Person_6,Person_4,Person_8",Pet_2,3,1,22,0,Working
+2025-10-27 22:38:00.816470,Bedroom,"Person_6,Person_8",,2,0,22,0,Reading a book
+2025-10-27 22:38:05.816470,Bathroom,"Person_6,Person_9,Person_7",Pet_3,3,1,22,0,Reading a book
+2025-10-27 22:38:10.816470,Balcony,"Person_4,Person_8",,2,0,22,0,Eating dinner
+2025-10-27 22:38:15.816470,Kitchen,"Person_8,Person_9,Person_5","Pet_5,Pet_3",3,2,22,0,Sleeping
+2025-10-27 22:38:20.816470,Bedroom,"Person_3,Person_4",,2,0,22,0,Relaxing
+2025-10-27 22:38:25.816470,Bedroom,"Person_10,Person_7,Person_9",,3,0,22,0,Eating dinner
+2025-10-27 22:38:30.816470,Study Room,"Person_9,Person_4,Person_3","Pet_5,Pet_3",3,2,22,0,Relaxing
+2025-10-27 22:38:35.816470,Bedroom,Person_6,"Pet_5,Pet_2",1,2,22,0,Watching TV
+2025-10-27 22:38:40.816470,Living Room,"Person_10,Person_1,Person_3","Pet_4,Pet_2",3,2,22,0,Watching TV
+2025-10-27 22:38:45.816470,Bathroom,Person_7,Pet_2,1,1,22,0,Watching TV
+2025-10-27 22:38:50.816470,Balcony,"Person_3,Person_4","Pet_2,Pet_4",2,2,22,0,Watching TV
+2025-10-27 22:38:55.816470,Study Room,"Person_5,Person_1","Pet_5,Pet_2",2,2,22,0,Playing with pets
+2025-10-27 22:39:00.816470,Study Room,Person_8,"Pet_4,Pet_1",1,2,22,0,Playing with pets
+2025-10-27 22:39:05.816470,Dining Room,"Person_2,Person_3",Pet_1,2,1,22,0,Eating dinner
+2025-10-27 22:39:10.816470,Balcony,"Person_2,Person_1",,2,0,22,0,Watching TV
+2025-10-27 22:39:15.816470,Bathroom,"Person_1,Person_7,Person_8","Pet_2,Pet_1",3,2,22,0,Watching TV
+2025-10-27 22:39:20.816470,Balcony,Person_10,"Pet_5,Pet_3",1,2,22,0,Watching TV
+2025-10-27 22:39:25.816470,Bedroom,"Person_1,Person_4",,2,0,22,0,Eating dinner
+2025-10-27 22:39:30.816470,Garage,Person_6,Pet_4,1,1,22,0,Eating dinner
+2025-10-27 22:39:35.816470,Study Room,"Person_9,Person_8",Pet_4,2,1,22,0,Playing with pets
+2025-10-27 22:39:40.816470,Garage,"Person_3,Person_2",,2,0,22,0,Reading a book
+2025-10-27 22:39:45.816470,Bathroom,"Person_2,Person_3,Person_6",,3,0,22,0,Sleeping
+2025-10-27 22:39:50.816470,Garage,"Person_4,Person_10,Person_3",Pet_3,3,1,22,0,Eating dinner
+2025-10-27 22:39:55.816470,Dining Room,"Person_5,Person_3,Person_4",,3,0,22,0,Playing with pets
+2025-10-27 22:40:00.816470,Garage,"Person_10,Person_1","Pet_2,Pet_5",2,2,22,0,Eating dinner
+2025-10-27 22:40:05.816470,Garage,Person_5,Pet_5,1,1,22,0,Reading a book
+2025-10-27 22:40:10.816470,Study Room,"Person_7,Person_6","Pet_3,Pet_2",2,2,22,0,Sleeping
+2025-10-27 22:40:15.816470,Study Room,"Person_10,Person_3","Pet_2,Pet_5",2,2,22,0,Sleeping
+2025-10-27 22:40:20.816470,Balcony,"Person_10,Person_4",Pet_5,2,1,22,0,Relaxing
+2025-10-27 22:40:25.816470,Study Room,Person_2,Pet_1,1,1,22,0,Reading a book
+2025-10-27 22:40:30.816470,Balcony,Person_3,"Pet_2,Pet_1",1,2,22,0,Playing with pets
+2025-10-27 22:40:35.816470,Garage,"Person_9,Person_7",Pet_2,2,1,22,0,Eating dinner
+2025-10-27 22:40:40.816470,Garage,"Person_2,Person_1",,2,0,22,0,Working
+2025-10-27 22:40:45.816470,Bedroom,"Person_1,Person_6",,2,0,22,0,Working
+2025-10-27 22:40:50.816470,Study Room,"Person_8,Person_3",Pet_2,2,1,22,0,Playing with pets
+2025-10-27 22:40:55.816470,Kitchen,Person_10,"Pet_3,Pet_4",1,2,22,0,Working
+2025-10-27 22:41:00.816470,Bedroom,"Person_10,Person_5","Pet_3,Pet_4",2,2,22,0,Eating dinner
+2025-10-27 22:41:05.816470,Bedroom,"Person_3,Person_9,Person_10","Pet_4,Pet_1",3,2,22,0,Watching TV
+2025-10-27 22:41:10.816470,Kitchen,Person_7,,1,0,22,0,Working
+2025-10-27 22:41:15.816470,Living Room,"Person_8,Person_1",,2,0,22,0,Relaxing
+2025-10-27 22:41:20.816470,Garage,Person_5,Pet_4,1,1,22,0,Eating dinner
+2025-10-27 22:41:25.816470,Bedroom,"Person_8,Person_3,Person_7","Pet_4,Pet_2",3,2,22,0,Relaxing
+2025-10-27 22:41:30.816470,Study Room,"Person_1,Person_10",,2,0,22,0,Reading a book
+2025-10-27 22:41:35.816470,Balcony,"Person_1,Person_4,Person_10","Pet_2,Pet_4",3,2,22,0,Eating dinner
+2025-10-27 22:41:40.816470,Bedroom,"Person_7,Person_5",,2,0,22,0,Playing with pets
+2025-10-27 22:41:45.816470,Garage,"Person_3,Person_7",,2,0,22,0,Playing with pets
+2025-10-27 22:41:50.816470,Kitchen,"Person_6,Person_2,Person_9",,3,0,22,0,Relaxing
+2025-10-27 22:41:55.816470,Dining Room,"Person_4,Person_3","Pet_5,Pet_3",2,2,22,0,Sleeping
+2025-10-27 22:42:00.816470,Dining Room,Person_6,Pet_1,1,1,22,0,Relaxing
+2025-10-27 22:42:05.816470,Balcony,"Person_7,Person_2",,2,0,22,0,Reading a book
+2025-10-27 22:42:10.816470,Kitchen,Person_10,,1,0,22,0,Sleeping
+2025-10-27 22:42:15.816470,Living Room,Person_10,"Pet_2,Pet_5",1,2,22,0,Watching TV
+2025-10-27 22:42:20.816470,Kitchen,Person_8,,1,0,22,0,Reading a book
+2025-10-27 22:42:25.816470,Dining Room,Person_5,Pet_5,1,1,22,0,Sleeping
+2025-10-27 22:42:30.816470,Garage,"Person_10,Person_9,Person_8",,3,0,22,0,Playing with pets
+2025-10-27 22:42:35.816470,Kitchen,"Person_9,Person_6",Pet_2,2,1,22,0,Eating dinner
+2025-10-27 22:42:40.816470,Living Room,Person_6,Pet_4,1,1,22,0,Watching TV
+2025-10-27 22:42:45.816470,Bathroom,"Person_1,Person_10,Person_7",Pet_4,3,1,22,0,Reading a book
+2025-10-27 22:42:50.816470,Bathroom,"Person_7,Person_2,Person_4",Pet_1,3,1,22,0,Reading a book
+2025-10-27 22:42:55.816470,Balcony,"Person_7,Person_6,Person_10",,3,0,22,0,Playing with pets
+2025-10-27 22:43:00.816470,Study Room,"Person_2,Person_8,Person_7","Pet_4,Pet_3",3,2,22,0,Relaxing
+2025-10-27 22:43:05.816470,Bathroom,"Person_2,Person_5,Person_8",Pet_2,3,1,22,0,Playing with pets
+2025-10-27 22:43:10.816470,Study Room,"Person_3,Person_4",Pet_5,2,1,22,0,Relaxing
+2025-10-27 22:43:15.816470,Bathroom,"Person_10,Person_7","Pet_5,Pet_1",2,2,22,0,Sleeping
+2025-10-27 22:43:20.816470,Study Room,Person_9,Pet_1,1,1,22,0,Reading a book
+2025-10-27 22:43:25.816470,Balcony,"Person_1,Person_6",,2,0,22,0,Sleeping
+2025-10-27 22:43:30.816470,Bedroom,"Person_7,Person_5",Pet_5,2,1,22,0,Working
+2025-10-27 22:43:35.816470,Bedroom,"Person_10,Person_4,Person_8","Pet_2,Pet_1",3,2,22,0,Playing with pets
+2025-10-27 22:43:40.816470,Kitchen,Person_7,"Pet_3,Pet_1",1,2,22,0,Watching TV
+2025-10-27 22:43:45.816470,Bathroom,Person_1,"Pet_4,Pet_1",1,2,22,0,Eating dinner
+2025-10-27 22:43:50.816470,Study Room,Person_2,"Pet_3,Pet_4",1,2,22,0,Sleeping
+2025-10-27 22:43:55.816470,Study Room,Person_8,Pet_3,1,1,22,0,Relaxing
+2025-10-27 22:44:00.816470,Bathroom,Person_6,,1,0,22,0,Playing with pets
+2025-10-27 22:44:05.816470,Living Room,Person_6,Pet_2,1,1,22,0,Reading a book
+2025-10-27 22:44:10.816470,Garage,Person_6,Pet_4,1,1,22,0,Playing with pets
+2025-10-27 22:44:15.816470,Study Room,Person_6,"Pet_5,Pet_2",1,2,22,0,Working
+2025-10-27 22:44:20.816470,Balcony,"Person_5,Person_8",,2,0,22,0,Reading a book
+2025-10-27 22:44:25.816470,Dining Room,Person_2,Pet_2,1,1,22,0,Watching TV
+2025-10-27 22:44:30.816470,Balcony,"Person_6,Person_5",,2,0,22,0,Relaxing
+2025-10-27 22:44:35.816470,Kitchen,Person_8,Pet_3,1,1,22,0,Sleeping
+2025-10-27 22:44:40.816470,Kitchen,"Person_5,Person_7,Person_4",Pet_2,3,1,22,0,Sleeping
+2025-10-27 22:44:45.816470,Study Room,"Person_2,Person_7",Pet_5,2,1,22,0,Working
+2025-10-27 22:44:50.816470,Garage,Person_3,,1,0,22,0,Watching TV
